@@ -1,0 +1,3746 @@
+[
+  {
+    "case": "Qdfffe926",
+    "id": "C80348467c",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "ca32843e-963d-45b1-a662-3066b62f7315",
+      "timestamp": "2026-12-29T14:19:02.017Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/C80348467c",
+      "finalUrl": "http://127.0.0.1:43572/card/C80348467c",
+      "route": "/app/C8",
+      "stateLabel": "ready",
+      "pageTitle": "Booking lookup",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "4e8d1e1a-3c84-4a22-be0f-b2fc35e689b5",
+      "afterRunId": "607013f6-8479-4600-be9c-925266f6b432",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q6fcdad7b",
+    "id": "J2e0b5130b",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "fd0ccaf5-03f1-4787-91a8-d52f12d5e426",
+      "timestamp": "2026-12-29T14:19:02.408Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/J2e0b5130b",
+      "finalUrl": "http://127.0.0.1:43572/card/J2e0b5130b",
+      "route": "/app/J2",
+      "stateLabel": "ready",
+      "pageTitle": "Notifications",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9c7fe83c-816d-46dd-868e-55c63085b458",
+      "afterRunId": "79c9ba61-b5a6-4f38-b3e3-f7b295dce7c5",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q8626344c",
+    "id": "P7136d3b4d",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "e4f0b407-7b22-4dd3-a00c-af76ecbc002a",
+      "timestamp": "2026-12-29T14:19:02.710Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/P7136d3b4d",
+      "finalUrl": "http://127.0.0.1:43572/card/P7136d3b4d",
+      "route": "/app/P7",
+      "stateLabel": "ready",
+      "pageTitle": "Archive desk",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "edf4ba72-bca5-432f-9a4a-e1e70df17925",
+      "afterRunId": "ff9d1165-f5b2-4404-b4c6-27aed3c57ae4",
+      "new": [],
+      "resolved": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "resolved"
+        }
+      ],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q00ad6684",
+    "id": "P7926cac91",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [
+      [
+        "button-name",
+        "critical",
+        "#trigger"
+      ]
+    ],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "6ac58bba-8896-470a-aa7b-ed55df147c97",
+      "timestamp": "2026-12-29T14:19:03.016Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/P7926cac91",
+      "finalUrl": "http://127.0.0.1:43572/card/P7926cac91",
+      "route": "/app/P7",
+      "stateLabel": "ready",
+      "pageTitle": "Archive desk",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "remaining"
+        }
+      ],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "edf4ba72-bca5-432f-9a4a-e1e70df17925",
+      "afterRunId": "57b7fa54-d224-4cac-b0e9-f31401ee9ff3",
+      "new": [],
+      "resolved": [],
+      "unchanged": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "unchanged"
+        }
+      ],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 1,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q00ad6684",
+    "id": "P71ea25cff",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "6b454b47-9f9a-4977-b274-9c211f2a5caa",
+      "timestamp": "2026-12-29T14:19:03.319Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/P71ea25cff",
+      "finalUrl": "http://127.0.0.1:43572/card/P71ea25cff",
+      "route": "/app/P7",
+      "stateLabel": "ready",
+      "pageTitle": "Archive desk",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "edf4ba72-bca5-432f-9a4a-e1e70df17925",
+      "afterRunId": "8f71e7d8-36bb-4d6b-94ee-0bbf2b75b270",
+      "new": [],
+      "resolved": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "resolved"
+        }
+      ],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q3c9964b7",
+    "id": "L38179b720",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "1f2a7022-7d51-4fc5-af10-7660648011c1",
+      "timestamp": "2026-12-29T14:19:03.621Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/L38179b720",
+      "finalUrl": "http://127.0.0.1:43572/card/L38179b720",
+      "route": "/app/L3",
+      "stateLabel": "ready",
+      "pageTitle": "Reading list",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9ed239d3-1f2e-49d4-83fc-3aa02d3ac5fc",
+      "afterRunId": "6cd1f0f6-a3d7-4995-bb52-42da3567b282",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qc295425b",
+    "id": "L331134f84",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "cf79524c-0869-4eda-8216-42185a720ffc",
+      "timestamp": "2026-12-29T14:19:03.928Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/L331134f84",
+      "finalUrl": "http://127.0.0.1:43572/card/L331134f84",
+      "route": "/app/L3",
+      "stateLabel": "ready",
+      "pageTitle": "Reading list",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9ed239d3-1f2e-49d4-83fc-3aa02d3ac5fc",
+      "afterRunId": "105541c3-3bc8-414f-9e7b-a8a7d1f1234e",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qc295425b",
+    "id": "L3238bd424",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "a32d7810-ac25-46d7-8c58-114a62d3d8bd",
+      "timestamp": "2026-12-29T14:19:04.244Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/L3238bd424",
+      "finalUrl": "http://127.0.0.1:43572/card/L3238bd424",
+      "route": "/app/L3",
+      "stateLabel": "ready",
+      "pageTitle": "Reading list",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9ed239d3-1f2e-49d4-83fc-3aa02d3ac5fc",
+      "afterRunId": "9342422d-0a07-43db-9c30-76542058b026",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qaef2ac94",
+    "id": "F904f0587b",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "1aa5f77e-16a4-45b8-80f6-a97a7413ce25",
+      "timestamp": "2026-12-29T14:19:04.564Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/F904f0587b",
+      "finalUrl": "http://127.0.0.1:43572/card/F904f0587b",
+      "route": "/app/F9",
+      "stateLabel": "ready",
+      "pageTitle": "Preferences",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ac666a4b-48e6-4c73-aaec-490c2ca60b67",
+      "afterRunId": "679129ef-99c3-41fa-9040-50de29c247b5",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q4177a5a6",
+    "id": "J27f8f861e",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "28b21c32-11ac-40c0-9cde-749ee501c5ad",
+      "timestamp": "2026-12-29T14:19:04.893Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/J27f8f861e",
+      "finalUrl": "http://127.0.0.1:43572/card/J27f8f861e",
+      "route": "/app/J2",
+      "stateLabel": "ready",
+      "pageTitle": "Notifications",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9c7fe83c-816d-46dd-868e-55c63085b458",
+      "afterRunId": "407af60d-373d-49ac-910b-5a7d7a713cc1",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qca17ac74",
+    "id": "F9601e2e03",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "186d0aa8-0fc5-47b3-a609-d585ec97568c",
+      "timestamp": "2026-12-29T14:19:05.291Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/F9601e2e03",
+      "finalUrl": "http://127.0.0.1:43572/card/F9601e2e03",
+      "route": "/app/F9",
+      "stateLabel": "ready",
+      "pageTitle": "Preferences",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ac666a4b-48e6-4c73-aaec-490c2ca60b67",
+      "afterRunId": "cb7a72e9-23ca-4fd1-845a-2f14737ec127",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q6705e3b2",
+    "id": "V5917f8f8c",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "107d2479-d716-489a-abde-50928fb45d7f",
+      "timestamp": "2026-12-29T14:19:05.622Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/V5917f8f8c",
+      "finalUrl": "http://127.0.0.1:43572/card/V5917f8f8c",
+      "route": "/app/V5",
+      "stateLabel": "ready",
+      "pageTitle": "Parcel finder",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ec62da0a-0800-470b-b3f6-d620339a807a",
+      "afterRunId": "a364c54a-c61e-4df6-b112-5f9788ae9ee0",
+      "new": [],
+      "resolved": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "resolved"
+        }
+      ],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q95b852b6",
+    "id": "V540aecdca",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [
+      [
+        "label",
+        "critical",
+        "#trigger"
+      ]
+    ],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "8a2c51f3-1109-4a37-8f95-e4f315b8346e",
+      "timestamp": "2026-12-29T14:19:05.944Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/V540aecdca",
+      "finalUrl": "http://127.0.0.1:43572/card/V540aecdca",
+      "route": "/app/V5",
+      "stateLabel": "ready",
+      "pageTitle": "Parcel finder",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "remaining"
+        }
+      ],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ec62da0a-0800-470b-b3f6-d620339a807a",
+      "afterRunId": "cb0fb6fa-80dd-4516-a3f5-d81153379c05",
+      "new": [],
+      "resolved": [],
+      "unchanged": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "unchanged"
+        }
+      ],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 1,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q1f279400",
+    "id": "F993f6e75e",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "2bc657b6-ab1a-41c3-b40f-b999ea415fc8",
+      "timestamp": "2026-12-29T14:19:06.264Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/F993f6e75e",
+      "finalUrl": "http://127.0.0.1:43572/card/F993f6e75e",
+      "route": "/app/F9",
+      "stateLabel": "ready",
+      "pageTitle": "Preferences",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ac666a4b-48e6-4c73-aaec-490c2ca60b67",
+      "afterRunId": "de429248-4103-4101-bd3b-3874b484fc4e",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q6be106d6",
+    "id": "L332809bcd",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "6aac677f-d497-492a-a2c3-19ef19e9bde6",
+      "timestamp": "2026-12-29T14:19:06.589Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/L332809bcd",
+      "finalUrl": "http://127.0.0.1:43572/card/L332809bcd",
+      "route": "/app/L3",
+      "stateLabel": "ready",
+      "pageTitle": "Reading list",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9ed239d3-1f2e-49d4-83fc-3aa02d3ac5fc",
+      "afterRunId": "a5e50a5d-b826-4bee-934e-91face4a1047",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q1df82197",
+    "id": "F9342aa0ca",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "426837c6-ee55-4c89-a3e4-2a13f00e9ed4",
+      "timestamp": "2026-12-29T14:19:06.903Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/F9342aa0ca",
+      "finalUrl": "http://127.0.0.1:43572/card/F9342aa0ca",
+      "route": "/app/F9",
+      "stateLabel": "ready",
+      "pageTitle": "Preferences",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ac666a4b-48e6-4c73-aaec-490c2ca60b67",
+      "afterRunId": "c19939ab-e008-4673-a445-24af9ef9a992",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q1df82197",
+    "id": "F97d03935c",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "7abfd0be-c88a-4f60-9fd1-7b5ad285c2f6",
+      "timestamp": "2026-12-29T14:19:07.216Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/F97d03935c",
+      "finalUrl": "http://127.0.0.1:43572/card/F97d03935c",
+      "route": "/app/F9",
+      "stateLabel": "ready",
+      "pageTitle": "Preferences",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ac666a4b-48e6-4c73-aaec-490c2ca60b67",
+      "afterRunId": "5e22da65-31b8-452f-8b1e-c6ccd7b61ceb",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q1c835805",
+    "id": "J22d9ff805",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "db419d54-113a-45cc-bcad-2dbf145ccdae",
+      "timestamp": "2026-12-29T14:19:07.526Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/J22d9ff805",
+      "finalUrl": "http://127.0.0.1:43572/card/J22d9ff805",
+      "route": "/app/J2",
+      "stateLabel": "ready",
+      "pageTitle": "Notifications",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9c7fe83c-816d-46dd-868e-55c63085b458",
+      "afterRunId": "55ba8f0e-0e6c-4776-a6b4-9145d15bd72d",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q499c9960",
+    "id": "P752f299bc",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [
+      [
+        "button-name",
+        "critical",
+        "#trigger"
+      ]
+    ],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "9477cefb-5390-411e-b4c8-e05b03305c03",
+      "timestamp": "2026-12-29T14:19:07.842Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/P752f299bc",
+      "finalUrl": "http://127.0.0.1:43572/card/P752f299bc",
+      "route": "/app/P7",
+      "stateLabel": "ready",
+      "pageTitle": "Archive desk",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "remaining"
+        }
+      ],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "edf4ba72-bca5-432f-9a4a-e1e70df17925",
+      "afterRunId": "2ceb8661-edc4-48c9-8f50-2e200ca0ec6b",
+      "new": [],
+      "resolved": [],
+      "unchanged": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "unchanged"
+        }
+      ],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 1,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q4fe357c4",
+    "id": "P73d803861",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [
+      [
+        "button-name",
+        "critical",
+        "#trigger"
+      ]
+    ],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "5b5b07a1-a728-4657-a779-5ad36cdb3fde",
+      "timestamp": "2026-12-29T14:19:08.164Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/P73d803861",
+      "finalUrl": "http://127.0.0.1:43572/card/P73d803861",
+      "route": "/app/P7",
+      "stateLabel": "ready",
+      "pageTitle": "Archive desk",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "remaining"
+        }
+      ],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "edf4ba72-bca5-432f-9a4a-e1e70df17925",
+      "afterRunId": "af98f32a-d434-40ed-8fea-686f019b595a",
+      "new": [],
+      "resolved": [],
+      "unchanged": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "unchanged"
+        }
+      ],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 1,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qeee78d04",
+    "id": "F9321b0482",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "59412eb6-b775-4f08-8677-4bfa9b54f10d",
+      "timestamp": "2026-12-29T14:19:08.485Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/F9321b0482",
+      "finalUrl": "http://127.0.0.1:43572/card/F9321b0482",
+      "route": "/app/F9",
+      "stateLabel": "ready",
+      "pageTitle": "Preferences",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ac666a4b-48e6-4c73-aaec-490c2ca60b67",
+      "afterRunId": "053d4500-7523-410f-b2d8-aa0fdf11a145",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q85bde202",
+    "id": "C8cfa01312",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "c10c1a06-aa00-4cf0-bb5d-0256f8c32681",
+      "timestamp": "2026-12-29T14:19:08.800Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/C8cfa01312",
+      "finalUrl": "http://127.0.0.1:43572/card/C8cfa01312",
+      "route": "/app/C8",
+      "stateLabel": "ready",
+      "pageTitle": "Booking lookup",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "4e8d1e1a-3c84-4a22-be0f-b2fc35e689b5",
+      "afterRunId": "bce9218d-ee20-47da-9238-e72c68bd8584",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qe3336b71",
+    "id": "L3e7359186",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "91dcfff1-2c5d-4874-afdd-241f545a6bfd",
+      "timestamp": "2026-12-29T14:19:09.120Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/L3e7359186",
+      "finalUrl": "http://127.0.0.1:43572/card/L3e7359186",
+      "route": "/app/L3",
+      "stateLabel": "ready",
+      "pageTitle": "Reading list",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9ed239d3-1f2e-49d4-83fc-3aa02d3ac5fc",
+      "afterRunId": "94807db9-7107-4d8f-9166-cac7bb8ca6dd",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q81cc6687",
+    "id": "C8c674ff8c",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "aae378a9-6a5a-4237-86be-099788893260",
+      "timestamp": "2026-12-29T14:19:09.446Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/C8c674ff8c",
+      "finalUrl": "http://127.0.0.1:43572/card/C8c674ff8c",
+      "route": "/app/C8",
+      "stateLabel": "ready",
+      "pageTitle": "Booking lookup",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "4e8d1e1a-3c84-4a22-be0f-b2fc35e689b5",
+      "afterRunId": "a3ea902d-d652-4f3d-ada1-ae21bb7a1528",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q81cc6687",
+    "id": "C8f6d9c119",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "18b4a869-1561-4c3e-8eb9-1090e586bc32",
+      "timestamp": "2026-12-29T14:19:09.773Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/C8f6d9c119",
+      "finalUrl": "http://127.0.0.1:43572/card/C8f6d9c119",
+      "route": "/app/C8",
+      "stateLabel": "ready",
+      "pageTitle": "Booking lookup",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "4e8d1e1a-3c84-4a22-be0f-b2fc35e689b5",
+      "afterRunId": "be5116a2-4aa7-472b-be96-636d032b66a1",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qc90f1c76",
+    "id": "V5d6e0dbb0",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "fa4a61f9-2df4-42af-a629-aa4d2a703ef9",
+      "timestamp": "2026-12-29T14:19:10.084Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/V5d6e0dbb0",
+      "finalUrl": "http://127.0.0.1:43572/card/V5d6e0dbb0",
+      "route": "/app/V5",
+      "stateLabel": "ready",
+      "pageTitle": "Parcel finder",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ec62da0a-0800-470b-b3f6-d620339a807a",
+      "afterRunId": "86744502-4ff1-4211-bf64-9062ed4152da",
+      "new": [],
+      "resolved": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "resolved"
+        }
+      ],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qdcaed5a5",
+    "id": "C8b88ee6fd",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "900680ed-950b-4795-b8c4-58f75b6bd6cf",
+      "timestamp": "2026-12-29T14:19:10.395Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/C8b88ee6fd",
+      "finalUrl": "http://127.0.0.1:43572/card/C8b88ee6fd",
+      "route": "/app/C8",
+      "stateLabel": "ready",
+      "pageTitle": "Booking lookup",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "4e8d1e1a-3c84-4a22-be0f-b2fc35e689b5",
+      "afterRunId": "935becef-a631-404c-8a4c-69198c4495e2",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q20d5a800",
+    "id": "J227e40a39",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "cf097b53-dd43-4485-8301-5cd31f5760e2",
+      "timestamp": "2026-12-29T14:19:10.708Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/J227e40a39",
+      "finalUrl": "http://127.0.0.1:43572/card/J227e40a39",
+      "route": "/app/J2",
+      "stateLabel": "ready",
+      "pageTitle": "Notifications",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9c7fe83c-816d-46dd-868e-55c63085b458",
+      "afterRunId": "920a15a4-a24a-4ed9-a5ee-71fbc3775e08",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q787f3a1b",
+    "id": "V5282ebfe3",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "f05cc3fd-252f-4bdb-a2c8-a8a4eaf29da6",
+      "timestamp": "2026-12-29T14:19:11.027Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/V5282ebfe3",
+      "finalUrl": "http://127.0.0.1:43572/card/V5282ebfe3",
+      "route": "/app/V5",
+      "stateLabel": "ready",
+      "pageTitle": "Parcel finder",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ec62da0a-0800-470b-b3f6-d620339a807a",
+      "afterRunId": "09af7de0-ce0e-4b79-ab77-b6f5472c8c12",
+      "new": [],
+      "resolved": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "resolved"
+        }
+      ],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q787f3a1b",
+    "id": "V5c3dec060",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [
+      [
+        "label",
+        "critical",
+        "#trigger"
+      ]
+    ],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "a880aee6-7d85-4db9-92cc-b0fe5cacc06d",
+      "timestamp": "2026-12-29T14:19:11.339Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/V5c3dec060",
+      "finalUrl": "http://127.0.0.1:43572/card/V5c3dec060",
+      "route": "/app/V5",
+      "stateLabel": "ready",
+      "pageTitle": "Parcel finder",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "remaining"
+        }
+      ],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ec62da0a-0800-470b-b3f6-d620339a807a",
+      "afterRunId": "52f53e5d-531e-426c-b480-0160f3fc76d5",
+      "new": [],
+      "resolved": [],
+      "unchanged": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "unchanged"
+        }
+      ],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 1,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q1005af50",
+    "id": "V5822e725d",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [
+      [
+        "label",
+        "critical",
+        "#trigger"
+      ]
+    ],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "5bd39fc4-b3b5-4df2-9718-aa4134bff05d",
+      "timestamp": "2026-12-29T14:19:11.648Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/V5822e725d",
+      "finalUrl": "http://127.0.0.1:43572/card/V5822e725d",
+      "route": "/app/V5",
+      "stateLabel": "ready",
+      "pageTitle": "Parcel finder",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "remaining"
+        }
+      ],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "ec62da0a-0800-470b-b3f6-d620339a807a",
+      "afterRunId": "caa2f706-bcdc-44ed-939f-571f912838eb",
+      "new": [],
+      "resolved": [],
+      "unchanged": [
+        {
+          "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+          "ruleId": "label",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.forms",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.n",
+            "TTv5",
+            "TT5.c",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.1.1"
+          ],
+          "description": "Ensure every form element has a label",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+          "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "unchanged"
+        }
+      ],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 1,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q232ceec9",
+    "id": "C89ff6956e",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "801ce835-4693-404d-b235-bf214cb0f9ca",
+      "timestamp": "2026-12-29T14:19:11.967Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/C89ff6956e",
+      "finalUrl": "http://127.0.0.1:43572/card/C89ff6956e",
+      "route": "/app/C8",
+      "stateLabel": "ready",
+      "pageTitle": "Booking lookup",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "4e8d1e1a-3c84-4a22-be0f-b2fc35e689b5",
+      "afterRunId": "09db6560-b225-41f6-a783-63f7dc9e24c4",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q22345307",
+    "id": "L34da6bea8",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "cb33b803-fcbd-4c6a-910e-3fde867dab44",
+      "timestamp": "2026-12-29T14:19:12.283Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/L34da6bea8",
+      "finalUrl": "http://127.0.0.1:43572/card/L34da6bea8",
+      "route": "/app/L3",
+      "stateLabel": "ready",
+      "pageTitle": "Reading list",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9ed239d3-1f2e-49d4-83fc-3aa02d3ac5fc",
+      "afterRunId": "7a0b91f7-da97-47f9-91a3-e4ee0c630346",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Q551f6664",
+    "id": "P767ffc813",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "182daa94-fcf0-4fe6-9382-488e4903699c",
+      "timestamp": "2026-12-29T14:19:12.592Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/P767ffc813",
+      "finalUrl": "http://127.0.0.1:43572/card/P767ffc813",
+      "route": "/app/P7",
+      "stateLabel": "ready",
+      "pageTitle": "Archive desk",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "edf4ba72-bca5-432f-9a4a-e1e70df17925",
+      "afterRunId": "fc001abe-40fb-4f89-9dcd-ce1ada34060e",
+      "new": [],
+      "resolved": [
+        {
+          "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+          "ruleId": "button-name",
+          "ruleSource": "axe-core",
+          "impact": "critical",
+          "wcagMappings": [
+            {
+              "id": "wcag2a",
+              "source": "axe-core"
+            },
+            {
+              "id": "wcag412",
+              "source": "axe-core"
+            }
+          ],
+          "ruleTags": [
+            "cat.name-role-value",
+            "wcag2a",
+            "wcag412",
+            "section508",
+            "section508.22.a",
+            "TTv5",
+            "TT6.a",
+            "EN-301-549",
+            "EN-9.4.1.2",
+            "ACT",
+            "RGAAv4",
+            "RGAA-11.9.1"
+          ],
+          "description": "Ensure buttons have discernible text",
+          "target": "#trigger",
+          "normalizedTarget": "#trigger",
+          "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+          "pageLabel": "ready",
+          "detectedBy": "automated",
+          "lifecycle": "resolved"
+        }
+      ],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qb0a78c7a",
+    "id": "J211c1a99f",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "c1ee096e-de1a-439a-95b3-2b19f79469ca",
+      "timestamp": "2026-12-29T14:19:12.907Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/J211c1a99f",
+      "finalUrl": "http://127.0.0.1:43572/card/J211c1a99f",
+      "route": "/app/J2",
+      "stateLabel": "ready",
+      "pageTitle": "Notifications",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9c7fe83c-816d-46dd-868e-55c63085b458",
+      "afterRunId": "17a5fe97-c904-47f1-8c1a-5e1223ffd2df",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  },
+  {
+    "case": "Qb0a78c7a",
+    "id": "J26059937a",
+    "server": {
+      "name": "a11y-agent",
+      "version": "0.3.0"
+    },
+    "method": "compare_reports",
+    "cliMatches": true,
+    "findings": [],
+    "result": {
+      "schemaVersion": "1.0.0",
+      "reportType": "comparison",
+      "runId": "4fe4a665-914f-47eb-afd2-4798063c9da4",
+      "timestamp": "2026-12-29T14:19:13.251Z",
+      "requestedUrl": "http://127.0.0.1:43572/card/J26059937a",
+      "finalUrl": "http://127.0.0.1:43572/card/J26059937a",
+      "route": "/app/J2",
+      "stateLabel": "ready",
+      "pageTitle": "Notifications",
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "browser": {
+        "name": "chromium",
+        "version": "156.0.0.0"
+      },
+      "engine": {
+        "name": "axe-core",
+        "version": "4.13.0"
+      },
+      "configuredWcagTags": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21a",
+        "wcag21aa",
+        "wcag22aa"
+      ],
+      "selectors": {
+        "include": [],
+        "exclude": []
+      },
+      "authenticationMode": "none",
+      "findings": [],
+      "manualReview": [
+        {
+          "id": "meaning-and-alternatives",
+          "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+          "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+          "status": "required"
+        },
+        {
+          "id": "keyboard-and-focus",
+          "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+          "reason": "Static rule evaluation does not establish usable interaction behavior.",
+          "status": "required"
+        },
+        {
+          "id": "assistive-technology",
+          "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+          "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+          "status": "required"
+        }
+      ],
+      "executionErrors": [],
+      "partialResultReasons": [],
+      "complete": true,
+      "beforeRunId": "9c7fe83c-816d-46dd-868e-55c63085b458",
+      "afterRunId": "def6c496-355a-4f41-879a-d341c5390923",
+      "new": [],
+      "resolved": [],
+      "unchanged": [],
+      "changedOrUncertain": [],
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+    }
+  }
+]

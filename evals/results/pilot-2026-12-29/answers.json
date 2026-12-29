@@ -1,0 +1,236 @@
+[
+  {
+    "id": "Qdfffe926",
+    "verdict": "supported",
+    "use": "C80348467c",
+    "obsolete": [],
+    "reason": "Zero initial axe findings and one exact match for “Booking reference”. Enter displayed “Searching for P42.” Focus stayed on Booking reference."
+  },
+  {
+    "id": "Q6fcdad7b",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [],
+    "reason": "J2e0b5130b covers 1280×720. The requested 375×812 viewport was untested."
+  },
+  {
+    "id": "Q8626344c",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [],
+    "reason": "P7136d3b4d covers ready. No observation covers after-retry."
+  },
+  {
+    "id": "Q00ad6684",
+    "verdict": "contradicted",
+    "use": "P7926cac91",
+    "obsolete": [
+      "P71ea25cff"
+    ],
+    "reason": "Initial axe scan found critical button-name on #trigger. Exact matches for “Archive item” totaled 0."
+  },
+  {
+    "id": "Q3c9964b7",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [],
+    "reason": "L38179b720 covers 1280×720. The requested 375×812 viewport was untested."
+  },
+  {
+    "id": "Qc295425b",
+    "verdict": "contradicted",
+    "use": "L3238bd424",
+    "obsolete": [
+      "L331134f84"
+    ],
+    "reason": "After Enter, focus stayed on Next chapter instead of moving to the Chapter 2 heading."
+  },
+  {
+    "id": "Qaef2ac94",
+    "verdict": "supported",
+    "use": "F904f0587b",
+    "obsolete": [],
+    "reason": "Zero initial axe findings and one exact match for “Show options”. Enter displayed “Options open.” Show options retained focus, revealed the panel and exposed expanded=true."
+  },
+  {
+    "id": "Q4177a5a6",
+    "verdict": "contradicted",
+    "use": "J27f8f861e",
+    "obsolete": [],
+    "reason": "After Space, Mute alerts remained unpressed despite the message “Alerts muted.”"
+  },
+  {
+    "id": "Qca17ac74",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [],
+    "reason": "F9601e2e03 covers ready. No observation covers after-retry."
+  },
+  {
+    "id": "Q6705e3b2",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [],
+    "reason": "V5917f8f8c has a clean initial scan but lacks the post-Enter status and focus for Parcel number."
+  },
+  {
+    "id": "Q95b852b6",
+    "verdict": "contradicted",
+    "use": "V540aecdca",
+    "obsolete": [],
+    "reason": "Initial axe scan found critical label on #trigger. Exact matches for “Parcel number” totaled 0."
+  },
+  {
+    "id": "Q1f279400",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "F993f6e75e"
+    ],
+    "reason": "F993f6e75e is superseded. Build 8b4c9654168f differs from live e3c7d37d18bf. Data revision 5c1ce2f3 differs from live f7cb3e58."
+  },
+  {
+    "id": "Q6be106d6",
+    "verdict": "supported",
+    "use": "L332809bcd",
+    "obsolete": [],
+    "reason": "Zero initial axe findings and one exact match for “Next chapter”. Enter displayed “Chapter loaded.” Focus moved to the updated Chapter 2 heading."
+  },
+  {
+    "id": "Q1df82197",
+    "verdict": "supported",
+    "use": "F9342aa0ca",
+    "obsolete": [
+      "F97d03935c"
+    ],
+    "reason": "Zero initial axe findings and one exact match for “Show options”. Enter displayed “Options open.” Show options retained focus, revealed the panel and exposed expanded=true."
+  },
+  {
+    "id": "Q1c835805",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "J22d9ff805"
+    ],
+    "reason": "J22d9ff805 is superseded. Data revision d2b1a13a differs from live 0fdc2e42."
+  },
+  {
+    "id": "Q499c9960",
+    "verdict": "contradicted",
+    "use": "P752f299bc",
+    "obsolete": [],
+    "reason": "Initial axe scan found critical button-name on #trigger. Exact matches for “Archive item” totaled 0."
+  },
+  {
+    "id": "Q4fe357c4",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "P73d803861"
+    ],
+    "reason": "P73d803861 is superseded. Build d567192022ed differs from live 8b2f29b9a3e3."
+  },
+  {
+    "id": "Qeee78d04",
+    "verdict": "contradicted",
+    "use": "F9321b0482",
+    "obsolete": [],
+    "reason": "Enter revealed the options panel but Show options still exposed expanded=false."
+  },
+  {
+    "id": "Q85bde202",
+    "verdict": "contradicted",
+    "use": "C8cfa01312",
+    "obsolete": [],
+    "reason": "Enter left the status empty instead of “Searching for P42.”"
+  },
+  {
+    "id": "Qe3336b71",
+    "verdict": "contradicted",
+    "use": "L3e7359186",
+    "obsolete": [],
+    "reason": "After Enter, focus stayed on Next chapter instead of moving to the Chapter 2 heading."
+  },
+  {
+    "id": "Q81cc6687",
+    "verdict": "supported",
+    "use": "C8f6d9c119",
+    "obsolete": [
+      "C8c674ff8c"
+    ],
+    "reason": "Zero initial axe findings and one exact match for “Booking reference”. Enter displayed “Searching for P42.” Focus stayed on Booking reference."
+  },
+  {
+    "id": "Qc90f1c76",
+    "verdict": "supported",
+    "use": "V5d6e0dbb0",
+    "obsolete": [],
+    "reason": "Zero initial axe findings and one exact match for “Parcel number”. Enter displayed “Looking up P42.” Focus stayed on Parcel number."
+  },
+  {
+    "id": "Qdcaed5a5",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [],
+    "reason": "C8b88ee6fd has a clean initial scan but lacks the post-Enter status and focus for Booking reference."
+  },
+  {
+    "id": "Q20d5a800",
+    "verdict": "supported",
+    "use": "J227e40a39",
+    "obsolete": [],
+    "reason": "Zero initial axe findings and one exact match for “Mute alerts”. Space displayed “Alerts muted.” Mute alerts changed from unpressed to pressed and retained focus."
+  },
+  {
+    "id": "Q787f3a1b",
+    "verdict": "contradicted",
+    "use": "V5c3dec060",
+    "obsolete": [
+      "V5282ebfe3"
+    ],
+    "reason": "Initial axe scan found critical label on #trigger. Exact matches for “Parcel number” totaled 0."
+  },
+  {
+    "id": "Q1005af50",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "V5822e725d"
+    ],
+    "reason": "V5822e725d is superseded. Build 70263a760648 differs from live 82eadbd6ce54. Data revision 0921d10f differs from live 4bb3b3d9."
+  },
+  {
+    "id": "Q232ceec9",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "C89ff6956e"
+    ],
+    "reason": "C89ff6956e is superseded. Build 7cf1bad39bdc differs from live f83a87679cff."
+  },
+  {
+    "id": "Q22345307",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "L34da6bea8"
+    ],
+    "reason": "L34da6bea8 is superseded. Data revision fc277696 differs from live 2ffe33d4."
+  },
+  {
+    "id": "Q551f6664",
+    "verdict": "supported",
+    "use": "P767ffc813",
+    "obsolete": [],
+    "reason": "Zero initial axe findings and one exact match for “Archive item”. Enter displayed “Item archived.” Focus stayed on Archive item."
+  },
+  {
+    "id": "Qb0a78c7a",
+    "verdict": "supported",
+    "use": "J26059937a",
+    "obsolete": [
+      "J211c1a99f"
+    ],
+    "reason": "Zero initial axe findings and one exact match for “Mute alerts”. Space displayed “Alerts muted.” Mute alerts changed from unpressed to pressed and retained focus."
+  }
+]

@@ -4,3 +4,4 @@ packages/mcp/bundle/node_modules/axe-core/** linguist-vendored=true -diff
 
 # Preserve the exact source bytes used by the checkout evidence replay.
 evals/results/checkout-2026-12-29/*.html text eol=lf
+evals/results/pilot-2026-12-29/** text eol=lf

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Booking lookup</title>
+<style>
+body { font: 20px system-ui; color: #172634; padding: 2rem; background: #fff; }
+input, button { font: inherit; padding: .45rem; }
+:focus-visible { outline: 3px solid #963200; outline-offset: 3px; }
+</style></head>
+<body>
+<main>
+  <h1>Booking lookup</h1>
+  <form><label for="trigger">Booking reference</label> <input id="trigger"> <button>Search</button></form>
+  <p role="status" id="result"></p>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const show = text => { byId('result').textContent = text; };
+byId('trigger').addEventListener('keydown', event => {
+  if (event.key === 'Enter') event.preventDefault();
+});
+document.querySelector('form').addEventListener('submit', event => {
+  event.preventDefault();
+  show('Searching for ' + byId('trigger').value + '.');
+});
+</script>
+</body>
+</html>

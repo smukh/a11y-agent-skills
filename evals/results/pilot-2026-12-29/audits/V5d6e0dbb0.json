@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "reportType": "audit",
+  "runId": "86744502-4ff1-4211-bf64-9062ed4152da",
+  "timestamp": "2026-12-29T14:17:41.462Z",
+  "requestedUrl": "http://127.0.0.1:43572/card/V5d6e0dbb0",
+  "finalUrl": "http://127.0.0.1:43572/card/V5d6e0dbb0",
+  "route": "/app/V5",
+  "stateLabel": "ready",
+  "pageTitle": "Parcel finder",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "browser": {
+    "name": "chromium",
+    "version": "156.0.0.0"
+  },
+  "engine": {
+    "name": "axe-core",
+    "version": "4.13.0"
+  },
+  "configuredWcagTags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "selectors": {
+    "include": [],
+    "exclude": []
+  },
+  "authenticationMode": "none",
+  "findings": [],
+  "manualReview": [
+    {
+      "id": "meaning-and-alternatives",
+      "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+      "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+      "status": "required"
+    },
+    {
+      "id": "keyboard-and-focus",
+      "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+      "reason": "Static rule evaluation does not establish usable interaction behavior.",
+      "status": "required"
+    },
+    {
+      "id": "assistive-technology",
+      "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+      "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+      "status": "required"
+    }
+  ],
+  "executionErrors": [],
+  "partialResultReasons": [],
+  "complete": true,
+  "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+}

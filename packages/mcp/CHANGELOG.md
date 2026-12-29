@@ -1,5 +1,12 @@
 # @a11y-agent/mcp
 
+## 0.4.0
+
+### Minor Changes
+
+- Update the server handshake and its bundle to 0.4.0. The pilot preserves the
+  original 0.3.0 responses.
+
 ## 0.3.0
 
 ### Minor Changes

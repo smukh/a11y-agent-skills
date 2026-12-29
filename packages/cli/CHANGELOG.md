@@ -1,5 +1,11 @@
 # @a11y-agent/cli
 
+## 0.4.0
+
+### Minor Changes
+
+- Report 0.4.0 in the CLI. The pilot records 36 comparisons with MCP.
+
 ## 0.3.0
 
 ### Minor Changes

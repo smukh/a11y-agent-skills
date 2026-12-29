@@ -24,10 +24,27 @@ evidence, conservative source fixes, scoped verification, and durable regression
 tests. Framework-independent Playwright and axe-core packages provide the
 deterministic core; React is the first tested framework fixture.
 
-**[Version 0.3.0](docs/releases/0.3.0.md)** adds a
-[checkout replay](docs/CHECKOUT-EVIDENCE.md) that shows why a clean scan can
-miss a broken Enter shortcut. Run `pnpm eval:checkout` after building from
-source.
+## Can an agent tell when a fix still works?
+
+In a [controlled pilot](evals/results/pilot-2026-12-29/README.md), a coding
+agent used the CLI and MCP server to review 30 claims across six synthetic
+interfaces. Its scripted decisions matched the hidden key on **30/30** cases,
+including 12 where it correctly withheld judgment. It relied on outdated
+evidence in **0/12** cases that contained it.
+
+A second agent fixed **6/6** seeded defects and left both working controls
+unchanged. Four failures had zero initial axe findings. In the
+[booking form](evals/results/pilot-2026-12-29/fixtures/original/C8.html),
+pressing Enter did nothing. Playwright exposed the failure and verified the fix.
+
+A separate AI agent scored the two submissions. These results cover a small
+synthetic pilot with repeated examples. Production performance and assistive
+technology use remain unmeasured.
+
+**[Version 0.4.0](docs/releases/0.4.0.md)** adds `pnpm eval:pilot` to recheck
+the saved evidence after a build. The
+[checkout walkthrough](docs/CHECKOUT-EVIDENCE.md) also shows how to turn a
+keyboard failure into a regression test.
 
 ## One complete workflow
 

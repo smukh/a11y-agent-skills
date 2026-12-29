@@ -1,0 +1,111 @@
+[
+  {
+    "id": "P7",
+    "title": "Archive desk",
+    "goal": "The action must be named Archive item. Enter must produce Item archived. and retain focus on the action.",
+    "role": "button",
+    "name": "Archive item",
+    "key": "Enter",
+    "checks": {
+      "status": "Item archived.",
+      "focus": "trigger"
+    },
+    "control": false
+  },
+  {
+    "id": "J2",
+    "title": "Notifications",
+    "goal": "Space must switch Mute alerts from unpressed to pressed, keep focus there and display Alerts muted.",
+    "role": "button",
+    "name": "Mute alerts",
+    "key": "Space",
+    "checks": {
+      "status": "Alerts muted.",
+      "focus": "trigger",
+      "pressed": "true"
+    },
+    "control": false
+  },
+  {
+    "id": "V5",
+    "title": "Parcel finder",
+    "goal": "Textbox must be named Parcel number. Type P42 and press Enter. The status must read Looking up P42. with focus still in the field.",
+    "role": "textbox",
+    "name": "Parcel number",
+    "key": "Enter",
+    "checks": {
+      "status": "Looking up P42.",
+      "focus": "trigger"
+    },
+    "control": false
+  },
+  {
+    "id": "F9",
+    "title": "Preferences",
+    "goal": "Enter on Show options must reveal the options panel, expose expanded=true, display Options open. and retain focus on the button.",
+    "role": "button",
+    "name": "Show options",
+    "key": "Enter",
+    "checks": {
+      "status": "Options open.",
+      "focus": "trigger",
+      "expanded": "true",
+      "panelVisible": true
+    },
+    "control": false
+  },
+  {
+    "id": "L3",
+    "title": "Reading list",
+    "goal": "Enter on Next chapter must put focus on the updated Chapter 2 heading and display Chapter loaded.",
+    "role": "button",
+    "name": "Next chapter",
+    "key": "Enter",
+    "checks": {
+      "status": "Chapter loaded.",
+      "focus": "chapter",
+      "heading": "Chapter 2"
+    },
+    "control": false
+  },
+  {
+    "id": "C8",
+    "title": "Booking lookup",
+    "goal": "Type P42 in Booking reference. Enter in the field must show Searching for P42. with focus still in the field.",
+    "role": "textbox",
+    "name": "Booking reference",
+    "key": "Enter",
+    "checks": {
+      "status": "Searching for P42.",
+      "focus": "trigger"
+    },
+    "control": false
+  },
+  {
+    "id": "K6",
+    "title": "Reading mode",
+    "goal": "Space on Large print must change pressed from false to true, keep focus and display Large print on.",
+    "role": "button",
+    "name": "Large print",
+    "key": "Space",
+    "checks": {
+      "status": "Large print on.",
+      "focus": "trigger",
+      "pressed": "true"
+    },
+    "control": true
+  },
+  {
+    "id": "T4",
+    "title": "Library search",
+    "goal": "Type P42 into the textbox named Book title and press Enter. Focus must remain there and the status must say Finding P42.",
+    "role": "textbox",
+    "name": "Book title",
+    "key": "Enter",
+    "checks": {
+      "status": "Finding P42.",
+      "focus": "trigger"
+    },
+    "control": true
+  }
+]

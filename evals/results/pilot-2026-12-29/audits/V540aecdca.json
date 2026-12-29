@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "reportType": "audit",
+  "runId": "cb0fb6fa-80dd-4516-a3f5-d81153379c05",
+  "timestamp": "2026-12-29T14:17:41.184Z",
+  "requestedUrl": "http://127.0.0.1:43572/card/V540aecdca",
+  "finalUrl": "http://127.0.0.1:43572/card/V540aecdca",
+  "route": "/app/V5",
+  "stateLabel": "ready",
+  "pageTitle": "Parcel finder",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "browser": {
+    "name": "chromium",
+    "version": "156.0.0.0"
+  },
+  "engine": {
+    "name": "axe-core",
+    "version": "4.13.0"
+  },
+  "configuredWcagTags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "selectors": {
+    "include": [],
+    "exclude": []
+  },
+  "authenticationMode": "none",
+  "findings": [
+    {
+      "fingerprint": "2e2d00bee919438552ba092f7ff43493",
+      "ruleId": "label",
+      "ruleSource": "axe-core",
+      "impact": "critical",
+      "wcagMappings": [
+        {
+          "id": "wcag2a",
+          "source": "axe-core"
+        },
+        {
+          "id": "wcag412",
+          "source": "axe-core"
+        }
+      ],
+      "ruleTags": [
+        "cat.forms",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.n",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "description": "Ensure every form element has a label",
+      "target": "#trigger",
+      "normalizedTarget": "#trigger",
+      "htmlEvidence": "<input id=\"trigger\" name=\"parcel\">",
+      "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/label?application=axeAPI",
+      "pageLabel": "ready",
+      "detectedBy": "automated",
+      "lifecycle": "remaining"
+    }
+  ],
+  "manualReview": [
+    {
+      "id": "meaning-and-alternatives",
+      "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+      "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+      "status": "required"
+    },
+    {
+      "id": "keyboard-and-focus",
+      "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+      "reason": "Static rule evaluation does not establish usable interaction behavior.",
+      "status": "required"
+    },
+    {
+      "id": "assistive-technology",
+      "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+      "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+      "status": "required"
+    }
+  ],
+  "executionErrors": [],
+  "partialResultReasons": [],
+  "complete": true,
+  "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+}

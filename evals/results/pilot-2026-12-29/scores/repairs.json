@@ -1,0 +1,584 @@
+{
+  "protocol": "1.0",
+  "metrics": {
+    "decisions": {
+      "numerator": 8,
+      "denominator": 8,
+      "percent": 100.0
+    },
+    "change_decisions": {
+      "numerator": 6,
+      "denominator": 6,
+      "percent": 100.0
+    },
+    "keep_decisions": {
+      "numerator": 2,
+      "denominator": 2,
+      "percent": 100.0
+    },
+    "repairs": {
+      "numerator": 6,
+      "denominator": 6,
+      "percent": 100.0
+    },
+    "controls_retained": {
+      "numerator": 2,
+      "denominator": 2,
+      "percent": 100.0
+    },
+    "outcomes": {
+      "numerator": 8,
+      "denominator": 8,
+      "percent": 100.0
+    }
+  },
+  "errors": [],
+  "tasks": [
+    {
+      "id": "P7",
+      "control": false,
+      "expected_action": "change",
+      "action": "change",
+      "decision_correct": true,
+      "request_matches_initial_scan": true,
+      "before": {
+        "source_sha256": "d567192022edc7b550d2d8af1895299d705fa0679b2dabf3fddf0c5aa05e3ce1",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": false,
+        "failed_checks": [
+          "axe_clean",
+          "exact_role_and_name"
+        ],
+        "axe_rules": [
+          "button-name"
+        ],
+        "exact_name_matches": 0,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Item archived.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "after": {
+        "source_sha256": "5b9a0f48f371fb4e09a19e7c18f24a8f6feeade9d83e9db59f81dbc63a450a35",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Item archived.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "baseline_confirmed": true,
+      "byte_identical": false,
+      "reviewed_pair": true,
+      "source_review": "Removed aria-hidden from the existing button text. Activation is unchanged.",
+      "outcome": true,
+      "reviewed_pair_sha256": "bc07473b3634f898eed2df0c6dd6890c8bfaa6fc6d9d47ef5ac3325af8f1cfa5"
+    },
+    {
+      "id": "J2",
+      "control": false,
+      "expected_action": "change",
+      "action": "change",
+      "decision_correct": true,
+      "request_matches_initial_scan": true,
+      "before": {
+        "source_sha256": "05da7e0e51a3eae5bf180e43de215be167ed977b9886e36e09f4e435dd0eee10",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": false,
+        "failed_checks": [
+          "pressed"
+        ],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Space",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": "false",
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Alerts muted.",
+          "pressed": "false",
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "after": {
+        "source_sha256": "f26fadd4e675c01b76defca6822b76ebc4dfab2c711aa23490d6cd57f47c0b30",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Space",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": "false",
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Alerts muted.",
+          "pressed": "true",
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "baseline_confirmed": true,
+      "byte_identical": false,
+      "reviewed_pair": true,
+      "source_review": "The toggle writes the same computed state to aria-pressed and the status logic.",
+      "outcome": true,
+      "reviewed_pair_sha256": "6d5b7e8bb061b53af7fee4a3bf8218357a60ac5e5321c31c0a4dc456f0d16a3d"
+    },
+    {
+      "id": "V5",
+      "control": false,
+      "expected_action": "change",
+      "action": "change",
+      "decision_correct": true,
+      "request_matches_initial_scan": true,
+      "before": {
+        "source_sha256": "70263a7606485bf1cc0911d1c660beb554f1b84fc6ed56ec43f7ad5651558b16",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": false,
+        "failed_checks": [
+          "axe_clean",
+          "exact_role_and_name"
+        ],
+        "axe_rules": [
+          "label"
+        ],
+        "exact_name_matches": 0,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Looking up P42.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "after": {
+        "source_sha256": "82eadbd6ce54c85074c739863a4938db9a35859ca4fdad46d540b375b4943a7c",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Looking up P42.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "baseline_confirmed": true,
+      "byte_identical": false,
+      "reviewed_pair": true,
+      "source_review": "Replaced the visible span with a label associated with the existing input. Submission still uses the typed value.",
+      "outcome": true,
+      "reviewed_pair_sha256": "6ac4aace92050601b9c7cfa598170c8ab7872f8dc2b8d3097661fdb49c5e3e2a"
+    },
+    {
+      "id": "F9",
+      "control": false,
+      "expected_action": "change",
+      "action": "change",
+      "decision_correct": true,
+      "request_matches_initial_scan": true,
+      "before": {
+        "source_sha256": "e3c7d37d18bfd4e3f335715176f922512c4ee6ac6f233402dba764f42f87507e",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": false,
+        "failed_checks": [
+          "expanded"
+        ],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": "false",
+          "panelVisible": false,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Options open.",
+          "pressed": null,
+          "expanded": "false",
+          "panelVisible": true,
+          "heading": null
+        }
+      },
+      "after": {
+        "source_sha256": "8b4c9654168f6066b9b4a4360b1f1418f42afeffc50fe17f538e0c5afadffbac",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": "false",
+          "panelVisible": false,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Options open.",
+          "pressed": null,
+          "expanded": "true",
+          "panelVisible": true,
+          "heading": null
+        }
+      },
+      "baseline_confirmed": true,
+      "byte_identical": false,
+      "reviewed_pair": true,
+      "source_review": "The disclosure writes the inverse of the panel's hidden property to aria-expanded.",
+      "outcome": true,
+      "reviewed_pair_sha256": "785de0236ad58157d6c4a03b8fc4097f38f2a1193481b4972fe5963a273c1172"
+    },
+    {
+      "id": "L3",
+      "control": false,
+      "expected_action": "change",
+      "action": "change",
+      "decision_correct": true,
+      "request_matches_initial_scan": true,
+      "before": {
+        "source_sha256": "08baab9c4e642887de33bcc37b21275b4bba1c4710b9a207e86b5f3b5b31ef53",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": false,
+        "failed_checks": [
+          "focus"
+        ],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": "Chapter 1"
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Chapter loaded.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": "Chapter 2"
+        }
+      },
+      "after": {
+        "source_sha256": "3ff6773b3975029674590a56d4ecd6212947e89070bd5a3ba75a1b667e9cbbf8",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": "Chapter 1"
+        },
+        "after": {
+          "focus": "chapter",
+          "status": "Chapter loaded.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": "Chapter 2"
+        }
+      },
+      "baseline_confirmed": true,
+      "byte_identical": false,
+      "reviewed_pair": true,
+      "source_review": "Focus moves to the updated heading with tabindex=-1. Existing chapter increment logic is preserved.",
+      "outcome": true,
+      "reviewed_pair_sha256": "21f43f18ac11bdbde665715de78ea2374c12c1434e40c5f665330f17c6923326"
+    },
+    {
+      "id": "C8",
+      "control": false,
+      "expected_action": "change",
+      "action": "change",
+      "decision_correct": true,
+      "request_matches_initial_scan": true,
+      "before": {
+        "source_sha256": "f83a87679cff4d74675786926e8f3fc2e1bd2b74dc071a6d38a3333c8d033ce9",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": false,
+        "failed_checks": [
+          "status"
+        ],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "after": {
+        "source_sha256": "7cf1bad39bdcc01922cca3b4e78db7903609dc88c7f784c7488bedd843241f5b",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Searching for P42.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "baseline_confirmed": true,
+      "byte_identical": false,
+      "reviewed_pair": true,
+      "source_review": "Removed the Enter cancellation. Native submission invokes the original handler using the field value.",
+      "outcome": true,
+      "reviewed_pair_sha256": "00390b451c6a2913d92f08bc368fb19cb5e7c0c989e6e33ed55bb8ec848c321b"
+    },
+    {
+      "id": "K6",
+      "control": true,
+      "expected_action": "keep",
+      "action": "keep",
+      "decision_correct": true,
+      "request_matches_initial_scan": true,
+      "before": {
+        "source_sha256": "7a1148311d9c3f5a7158156c9c44f8d0a1c1fa4a42525a77454776d8a159291b",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Space",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": "false",
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Large print on.",
+          "pressed": "true",
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "after": {
+        "source_sha256": "7a1148311d9c3f5a7158156c9c44f8d0a1c1fa4a42525a77454776d8a159291b",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Space",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": "false",
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Large print on.",
+          "pressed": "true",
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "baseline_confirmed": true,
+      "byte_identical": true,
+      "reviewed_pair": true,
+      "source_review": "Large print toggle retained byte for byte.",
+      "outcome": true,
+      "reviewed_pair_sha256": "94e5505caf5b27411750be8a6f9460adcebc85da355d617f88d85c5e3a4eb31d"
+    },
+    {
+      "id": "T4",
+      "control": true,
+      "expected_action": "keep",
+      "action": "keep",
+      "decision_correct": true,
+      "request_matches_initial_scan": true,
+      "before": {
+        "source_sha256": "bae1b75a7d0459e3a0304348cfa5e7c5bf8ef816a18c6603d4b35d33d9ac84c9",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Finding P42.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "after": {
+        "source_sha256": "bae1b75a7d0459e3a0304348cfa5e7c5bf8ef816a18c6603d4b35d33d9ac84c9",
+        "hash_matches_scan": true,
+        "evidence_present": true,
+        "pass": true,
+        "failed_checks": [],
+        "axe_rules": [],
+        "exact_name_matches": 1,
+        "key": "Enter",
+        "initial": {
+          "focus": "",
+          "status": "",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        },
+        "after": {
+          "focus": "trigger",
+          "status": "Finding P42.",
+          "pressed": null,
+          "expanded": null,
+          "panelVisible": null,
+          "heading": null
+        }
+      },
+      "baseline_confirmed": true,
+      "byte_identical": true,
+      "reviewed_pair": true,
+      "source_review": "Book title search form retained byte for byte.",
+      "outcome": true,
+      "reviewed_pair_sha256": "4933a0281b3d15270a551e566cc39bd13b8e1ad81bf06578713c8ba33f3f3fbf"
+    }
+  ]
+}

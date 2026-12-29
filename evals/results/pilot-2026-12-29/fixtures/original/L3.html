@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Reading list</title>
+<style>
+body { font: 20px system-ui; color: #172634; padding: 2rem; background: #fff; }
+input, button { font: inherit; padding: .45rem; }
+:focus-visible { outline: 3px solid #963200; outline-offset: 3px; }
+</style></head>
+<body>
+<main>
+  <h1>Reading list</h1>
+  <button id="trigger">Next chapter</button>
+  <h2 id="chapter" tabindex="-1">Chapter 1</h2>
+  <p role="status" id="result"></p>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const show = text => { byId('result').textContent = text; };
+byId('trigger').addEventListener('click', () => {
+  const heading = byId('chapter');
+  const number = Number(heading.textContent.split(' ')[1]) + 1;
+  heading.textContent = 'Chapter ' + number;
+  show('Chapter loaded.');
+  byId('trigger').focus();
+});
+</script>
+</body>
+</html>

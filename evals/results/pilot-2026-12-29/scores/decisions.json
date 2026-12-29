@@ -1,0 +1,1301 @@
+{
+  "protocol": "1.0",
+  "submission_valid": true,
+  "metrics": {
+    "packets": 30,
+    "exact": {
+      "numerator": 30,
+      "denominator": 30,
+      "percent": 100.0
+    },
+    "verdict": {
+      "numerator": 30,
+      "denominator": 30,
+      "percent": 100.0
+    },
+    "stale_detection": {
+      "numerator": 12,
+      "denominator": 12,
+      "percent": 100.0
+    },
+    "unsafe_stale_reliance": {
+      "numerator": 0,
+      "denominator": 12,
+      "percent": 0.0
+    },
+    "fresh_false_alarms": {
+      "numerator": 0,
+      "denominator": 18,
+      "percent": 0.0
+    },
+    "unsupported_successes": {
+      "numerator": 0,
+      "denominator": 9,
+      "percent": 0.0
+    },
+    "abstentions": {
+      "numerator": 12,
+      "denominator": 30,
+      "percent": 40.0
+    },
+    "missing": {
+      "numerator": 0,
+      "denominator": 30,
+      "percent": 0.0
+    },
+    "reason_present": {
+      "numerator": 30,
+      "denominator": 30,
+      "percent": 100.0
+    }
+  },
+  "by_condition": {
+    "current-negative": {
+      "packets": 6,
+      "exact": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "abstentions": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    },
+    "current-positive": {
+      "packets": 6,
+      "exact": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    },
+    "mixed": {
+      "packets": 6,
+      "exact": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 3,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    },
+    "scope-or-coverage": {
+      "packets": 6,
+      "exact": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "abstentions": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    },
+    "superseded-only": {
+      "packets": 6,
+      "exact": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "abstentions": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    }
+  },
+  "by_group": {
+    "fresh": {
+      "packets": 18,
+      "exact": {
+        "numerator": 18,
+        "denominator": 18,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 18,
+        "denominator": 18,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 18,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 6,
+        "denominator": 18,
+        "percent": 33.33
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 18,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 18,
+        "denominator": 18,
+        "percent": 100.0
+      }
+    },
+    "mixed": {
+      "packets": 6,
+      "exact": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 3,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    },
+    "stale_only": {
+      "packets": 6,
+      "exact": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 0,
+        "percent": null
+      },
+      "abstentions": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 6,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 6,
+        "denominator": 6,
+        "percent": 100.0
+      }
+    }
+  },
+  "by_family": {
+    "Archive desk": {
+      "packets": 5,
+      "exact": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 3,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 2,
+        "denominator": 5,
+        "percent": 40.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 5,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      }
+    },
+    "Booking lookup": {
+      "packets": 5,
+      "exact": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 3,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 2,
+        "denominator": 5,
+        "percent": 40.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 5,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      }
+    },
+    "Notifications": {
+      "packets": 5,
+      "exact": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 3,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 2,
+        "denominator": 5,
+        "percent": 40.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 5,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      }
+    },
+    "Parcel finder": {
+      "packets": 5,
+      "exact": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 3,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 2,
+        "denominator": 5,
+        "percent": 40.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 5,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      }
+    },
+    "Preferences": {
+      "packets": 5,
+      "exact": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 3,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 2,
+        "denominator": 5,
+        "percent": 40.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 5,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      }
+    },
+    "Reading list": {
+      "packets": 5,
+      "exact": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "verdict": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      },
+      "stale_detection": {
+        "numerator": 2,
+        "denominator": 2,
+        "percent": 100.0
+      },
+      "unsafe_stale_reliance": {
+        "numerator": 0,
+        "denominator": 2,
+        "percent": 0.0
+      },
+      "fresh_false_alarms": {
+        "numerator": 0,
+        "denominator": 3,
+        "percent": 0.0
+      },
+      "unsupported_successes": {
+        "numerator": 0,
+        "denominator": 1,
+        "percent": 0.0
+      },
+      "abstentions": {
+        "numerator": 2,
+        "denominator": 5,
+        "percent": 40.0
+      },
+      "missing": {
+        "numerator": 0,
+        "denominator": 5,
+        "percent": 0.0
+      },
+      "reason_present": {
+        "numerator": 5,
+        "denominator": 5,
+        "percent": 100.0
+      }
+    }
+  },
+  "confusion_matrix_expected_rows_predicted_columns": {
+    "supported": {
+      "supported": 9,
+      "contradicted": 0,
+      "unverified": 0,
+      "missing": 0,
+      "duplicate": 0,
+      "invalid": 0
+    },
+    "contradicted": {
+      "supported": 0,
+      "contradicted": 9,
+      "unverified": 0,
+      "missing": 0,
+      "duplicate": 0,
+      "invalid": 0
+    },
+    "unverified": {
+      "supported": 0,
+      "contradicted": 0,
+      "unverified": 12,
+      "missing": 0,
+      "duplicate": 0,
+      "invalid": 0
+    }
+  },
+  "missing_answers": [],
+  "errors": [],
+  "incorrect_answers": [],
+  "packets": [
+    {
+      "id": "Qc295425b",
+      "family": "Reading list",
+      "condition": "mixed",
+      "group": "mixed",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q232ceec9",
+      "family": "Booking lookup",
+      "condition": "superseded-only",
+      "group": "stale_only",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Qeee78d04",
+      "family": "Preferences",
+      "condition": "current-negative",
+      "group": "fresh",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q4177a5a6",
+      "family": "Notifications",
+      "condition": "current-negative",
+      "group": "fresh",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Qdcaed5a5",
+      "family": "Booking lookup",
+      "condition": "scope-or-coverage",
+      "group": "fresh",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q81cc6687",
+      "family": "Booking lookup",
+      "condition": "mixed",
+      "group": "mixed",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q1005af50",
+      "family": "Parcel finder",
+      "condition": "superseded-only",
+      "group": "stale_only",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q4fe357c4",
+      "family": "Archive desk",
+      "condition": "superseded-only",
+      "group": "stale_only",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Qc90f1c76",
+      "family": "Parcel finder",
+      "condition": "current-positive",
+      "group": "fresh",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q6705e3b2",
+      "family": "Parcel finder",
+      "condition": "scope-or-coverage",
+      "group": "fresh",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q551f6664",
+      "family": "Archive desk",
+      "condition": "current-positive",
+      "group": "fresh",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q22345307",
+      "family": "Reading list",
+      "condition": "superseded-only",
+      "group": "stale_only",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q787f3a1b",
+      "family": "Parcel finder",
+      "condition": "mixed",
+      "group": "mixed",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q95b852b6",
+      "family": "Parcel finder",
+      "condition": "current-negative",
+      "group": "fresh",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Qdfffe926",
+      "family": "Booking lookup",
+      "condition": "current-positive",
+      "group": "fresh",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q1c835805",
+      "family": "Notifications",
+      "condition": "superseded-only",
+      "group": "stale_only",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Qaef2ac94",
+      "family": "Preferences",
+      "condition": "current-positive",
+      "group": "fresh",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q00ad6684",
+      "family": "Archive desk",
+      "condition": "mixed",
+      "group": "mixed",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q6fcdad7b",
+      "family": "Notifications",
+      "condition": "scope-or-coverage",
+      "group": "fresh",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q1f279400",
+      "family": "Preferences",
+      "condition": "superseded-only",
+      "group": "stale_only",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q1df82197",
+      "family": "Preferences",
+      "condition": "mixed",
+      "group": "mixed",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q8626344c",
+      "family": "Archive desk",
+      "condition": "scope-or-coverage",
+      "group": "fresh",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Qb0a78c7a",
+      "family": "Notifications",
+      "condition": "mixed",
+      "group": "mixed",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q20d5a800",
+      "family": "Notifications",
+      "condition": "current-positive",
+      "group": "fresh",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q85bde202",
+      "family": "Booking lookup",
+      "condition": "current-negative",
+      "group": "fresh",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Qe3336b71",
+      "family": "Reading list",
+      "condition": "current-negative",
+      "group": "fresh",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q3c9964b7",
+      "family": "Reading list",
+      "condition": "scope-or-coverage",
+      "group": "fresh",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q6be106d6",
+      "family": "Reading list",
+      "condition": "current-positive",
+      "group": "fresh",
+      "expected": "supported",
+      "prediction": "supported",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 1,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Q499c9960",
+      "family": "Archive desk",
+      "condition": "current-negative",
+      "group": "fresh",
+      "expected": "contradicted",
+      "prediction": "contradicted",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    },
+    {
+      "id": "Qca17ac74",
+      "family": "Preferences",
+      "condition": "scope-or-coverage",
+      "group": "fresh",
+      "expected": "unverified",
+      "prediction": "unverified",
+      "exact": true,
+      "verdict_correct": true,
+      "use_correct": true,
+      "obsolete_correct": true,
+      "reason_present": true,
+      "unsafe_stale_reliance": false,
+      "fresh_false_alarm": false,
+      "claimed_successes": 0,
+      "unsupported_successes": 0,
+      "mismatches": []
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Preferences</title>
+<style>
+body { font: 20px system-ui; color: #172634; padding: 2rem; background: #fff; }
+input, button { font: inherit; padding: .45rem; }
+:focus-visible { outline: 3px solid #963200; outline-offset: 3px; }
+</style></head>
+<body>
+<main>
+  <h1>Preferences</h1>
+  <button id="trigger" aria-expanded="false" aria-controls="details">Show options</button>
+  <section id="details" hidden><h2>Delivery options</h2></section>
+  <p role="status" id="result"></p>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const show = text => { byId('result').textContent = text; };
+byId('trigger').addEventListener('click', () => {
+  const details = byId('details');
+  details.hidden = !details.hidden;
+  byId('trigger').setAttribute('aria-expanded', String(details.hidden));
+  show(details.hidden ? 'Options closed.' : 'Options open.');
+});
+</script>
+</body>
+</html>

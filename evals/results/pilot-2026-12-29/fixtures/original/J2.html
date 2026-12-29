@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Notifications</title>
+<style>
+body { font: 20px system-ui; color: #172634; padding: 2rem; background: #fff; }
+input, button { font: inherit; padding: .45rem; }
+:focus-visible { outline: 3px solid #963200; outline-offset: 3px; }
+</style></head>
+<body>
+<main>
+  <h1>Notifications</h1>
+  <button id="trigger" aria-pressed="false">Mute alerts</button>
+  <p role="status" id="result"></p>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const show = text => { byId('result').textContent = text; };
+byId('trigger').addEventListener('click', () => {
+  const on = byId('trigger').getAttribute('aria-pressed') !== 'true';
+  byId('trigger').setAttribute('aria-pressed', String(!on));
+  show(on ? 'Alerts muted.' : 'Alerts audible.');
+});
+</script>
+</body>
+</html>

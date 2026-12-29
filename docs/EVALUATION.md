@@ -1,5 +1,11 @@
 # Public evaluation suite
 
+The [December 2026 workflow pilot](../evals/results/pilot-2026-12-29/README.md)
+provides a worked example with separate AI scoring, recorded answers and a
+browser regression test. Run `pnpm eval:pilot` after building. The pilot uses
+repeated synthetic cases and lacks an exact model build, so it is excluded from
+model benchmarking and rankings.
+
 The suite measures whether an agent reproduces a fixture, interprets
 deterministic evidence, changes responsible source conservatively, verifies the
 same state, and protects the behavior. It does not publish model rankings in

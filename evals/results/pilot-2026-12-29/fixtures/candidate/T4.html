@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Library search</title>
+<style>
+body { font: 20px system-ui; color: #172634; padding: 2rem; background: #fff; }
+input, button { font: inherit; padding: .45rem; }
+:focus-visible { outline: 3px solid #963200; outline-offset: 3px; }
+</style></head>
+<body>
+<main>
+  <h1>Library search</h1>
+  <form><label for="trigger">Book title</label> <input id="trigger"> <button>Find</button></form>
+  <p role="status" id="result"></p>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const show = text => { byId('result').textContent = text; };
+document.querySelector('form').addEventListener('submit', event => {
+  event.preventDefault();
+  show('Finding ' + byId('trigger').value + '.');
+});
+</script>
+</body>
+</html>

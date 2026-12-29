@@ -1,5 +1,12 @@
 # @a11y-agent/core
 
+## 0.4.0
+
+### Minor Changes
+
+- Exercise report comparison and browser scanning against the pilot fixtures.
+  Public schemas remain at 1.0.0.
+
 ## 0.3.0
 
 ### Minor Changes

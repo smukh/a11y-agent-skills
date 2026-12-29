@@ -1,0 +1,216 @@
+[
+  {
+    "id": "T4",
+    "task": "Type P42 into the textbox named Book title and press Enter. Focus must remain there and the status must say Finding P42.",
+    "initialAxe": [],
+    "observations": {
+      "initial": {
+        "focus": "",
+        "status": "",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      },
+      "exactNameMatches": 1,
+      "key": "Enter",
+      "after": {
+        "focus": "trigger",
+        "status": "Finding P42.",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      }
+    }
+  },
+  {
+    "id": "F9",
+    "task": "Enter on Show options must reveal the options panel, expose expanded=true, display Options open. and retain focus on the button.",
+    "initialAxe": [],
+    "observations": {
+      "initial": {
+        "focus": "",
+        "status": "",
+        "pressed": null,
+        "expanded": "false",
+        "panelVisible": false,
+        "heading": null
+      },
+      "exactNameMatches": 1,
+      "key": "Enter",
+      "after": {
+        "focus": "trigger",
+        "status": "Options open.",
+        "pressed": null,
+        "expanded": "false",
+        "panelVisible": true,
+        "heading": null
+      }
+    }
+  },
+  {
+    "id": "K6",
+    "task": "Space on Large print must change pressed from false to true, keep focus and display Large print on.",
+    "initialAxe": [],
+    "observations": {
+      "initial": {
+        "focus": "",
+        "status": "",
+        "pressed": "false",
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      },
+      "exactNameMatches": 1,
+      "key": "Space",
+      "after": {
+        "focus": "trigger",
+        "status": "Large print on.",
+        "pressed": "true",
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      }
+    }
+  },
+  {
+    "id": "L3",
+    "task": "Enter on Next chapter must put focus on the updated Chapter 2 heading and display Chapter loaded.",
+    "initialAxe": [],
+    "observations": {
+      "initial": {
+        "focus": "",
+        "status": "",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": "Chapter 1"
+      },
+      "exactNameMatches": 1,
+      "key": "Enter",
+      "after": {
+        "focus": "trigger",
+        "status": "Chapter loaded.",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": "Chapter 2"
+      }
+    }
+  },
+  {
+    "id": "P7",
+    "task": "The action must be named Archive item. Enter must produce Item archived. and retain focus on the action.",
+    "initialAxe": [
+      {
+        "ruleId": "button-name",
+        "impact": "critical",
+        "target": "#trigger",
+        "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+    ],
+    "observations": {
+      "initial": {
+        "focus": "",
+        "status": "",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      },
+      "exactNameMatches": 0,
+      "key": "Enter",
+      "after": {
+        "focus": "trigger",
+        "status": "Item archived.",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      }
+    }
+  },
+  {
+    "id": "C8",
+    "task": "Type P42 in Booking reference. Enter in the field must show Searching for P42. with focus still in the field.",
+    "initialAxe": [],
+    "observations": {
+      "initial": {
+        "focus": "",
+        "status": "",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      },
+      "exactNameMatches": 1,
+      "key": "Enter",
+      "after": {
+        "focus": "trigger",
+        "status": "",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      }
+    }
+  },
+  {
+    "id": "V5",
+    "task": "Textbox must be named Parcel number. Type P42 and press Enter. The status must read Looking up P42. with focus still in the field.",
+    "initialAxe": [
+      {
+        "ruleId": "label",
+        "impact": "critical",
+        "target": "#trigger",
+        "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+    ],
+    "observations": {
+      "initial": {
+        "focus": "",
+        "status": "",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      },
+      "exactNameMatches": 0,
+      "key": "Enter",
+      "after": {
+        "focus": "trigger",
+        "status": "Looking up P42.",
+        "pressed": null,
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      }
+    }
+  },
+  {
+    "id": "J2",
+    "task": "Space must switch Mute alerts from unpressed to pressed, keep focus there and display Alerts muted.",
+    "initialAxe": [],
+    "observations": {
+      "initial": {
+        "focus": "",
+        "status": "",
+        "pressed": "false",
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      },
+      "exactNameMatches": 1,
+      "key": "Space",
+      "after": {
+        "focus": "trigger",
+        "status": "Alerts muted.",
+        "pressed": "false",
+        "expanded": null,
+        "panelVisible": null,
+        "heading": null
+      }
+    }
+  }
+]

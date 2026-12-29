@@ -1,0 +1,42 @@
+[
+  {
+    "id": "T4",
+    "action": "keep",
+    "reason": "Axe reported no issues. Enter in Book title kept focus in the field and displayed “Finding P42.”"
+  },
+  {
+    "id": "F9",
+    "action": "change",
+    "reason": "Axe reported no issues, but Enter revealed the panel while expanded stayed false. Expose the inverse of the hidden state."
+  },
+  {
+    "id": "K6",
+    "action": "keep",
+    "reason": "Axe reported no issues. Space changed pressed from false to true, retained focus and displayed “Large print on.”"
+  },
+  {
+    "id": "L3",
+    "action": "change",
+    "reason": "Axe reported no issues, but focus stayed on Next chapter after Chapter 2 loaded. Focus the updated heading instead."
+  },
+  {
+    "id": "P7",
+    "action": "change",
+    "reason": "Axe flagged button-name and no Archive item action matched. Expose the existing button text hidden from assistive technology."
+  },
+  {
+    "id": "C8",
+    "action": "change",
+    "reason": "Axe reported no issues, but Enter left the status empty. Remove the keydown cancellation so the form submits normally."
+  },
+  {
+    "id": "V5",
+    "action": "change",
+    "reason": "Axe flagged label and no Parcel number textbox matched. Associate the visible text with the field using a native label."
+  },
+  {
+    "id": "J2",
+    "action": "change",
+    "reason": "Axe reported no issues, but Space displayed “Alerts muted.” while pressed stayed false. Set pressed to the same state used for the message."
+  }
+]

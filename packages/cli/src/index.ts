@@ -209,7 +209,7 @@ const program = new Command();
 program
   .name("a11y-agent")
   .description("Find the regression, fix the source, prove the repair.")
-  .version("0.3.0")
+  .version("0.4.0")
   .showSuggestionAfterError();
 
 addSharedOptions(

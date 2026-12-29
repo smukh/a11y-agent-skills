@@ -1,0 +1,1278 @@
+{
+  "C8": {
+    "source": "fixtures/original/C8.html",
+    "exactNameMatches": 1,
+    "rev": "f83a87679cff4d74675786926e8f3fc2e1bd2b74dc071a6d38a3333c8d033ce9",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "C80348467c": {
+    "source": "fixtures/reference/C8.html",
+    "exactNameMatches": 1,
+    "rev": "7cf1bad39bdcc01922cca3b4e78db7903609dc88c7f784c7488bedd843241f5b",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Searching for P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "C89ff6956e": {
+    "source": "fixtures/reference/C8.html",
+    "exactNameMatches": 1,
+    "rev": "7cf1bad39bdcc01922cca3b4e78db7903609dc88c7f784c7488bedd843241f5b",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Searching for P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "C8b88ee6fd": {
+    "source": "fixtures/original/C8.html",
+    "exactNameMatches": 1,
+    "rev": "f83a87679cff4d74675786926e8f3fc2e1bd2b74dc071a6d38a3333c8d033ce9",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "C8c674ff8c": {
+    "source": "fixtures/original/C8.html",
+    "exactNameMatches": 1,
+    "rev": "f83a87679cff4d74675786926e8f3fc2e1bd2b74dc071a6d38a3333c8d033ce9",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "C8cfa01312": {
+    "source": "fixtures/original/C8.html",
+    "exactNameMatches": 1,
+    "rev": "f83a87679cff4d74675786926e8f3fc2e1bd2b74dc071a6d38a3333c8d033ce9",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "C8f6d9c119": {
+    "source": "fixtures/reference/C8.html",
+    "exactNameMatches": 1,
+    "rev": "7cf1bad39bdcc01922cca3b4e78db7903609dc88c7f784c7488bedd843241f5b",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Searching for P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "C8post": {
+    "source": "fixtures/candidate/C8.html",
+    "exactNameMatches": 1,
+    "rev": "7cf1bad39bdcc01922cca3b4e78db7903609dc88c7f784c7488bedd843241f5b",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Searching for P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "C8x": {
+    "source": "fixtures/reference/C8.html",
+    "exactNameMatches": 1,
+    "rev": "7cf1bad39bdcc01922cca3b4e78db7903609dc88c7f784c7488bedd843241f5b",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Searching for P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "F9": {
+    "source": "fixtures/original/F9.html",
+    "exactNameMatches": 1,
+    "rev": "e3c7d37d18bfd4e3f335715176f922512c4ee6ac6f233402dba764f42f87507e",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "F904f0587b": {
+    "source": "fixtures/reference/F9.html",
+    "exactNameMatches": 1,
+    "rev": "8b4c9654168f6066b9b4a4360b1f1418f42afeffc50fe17f538e0c5afadffbac",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "true",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "F9321b0482": {
+    "source": "fixtures/original/F9.html",
+    "exactNameMatches": 1,
+    "rev": "e3c7d37d18bfd4e3f335715176f922512c4ee6ac6f233402dba764f42f87507e",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "F9342aa0ca": {
+    "source": "fixtures/reference/F9.html",
+    "exactNameMatches": 1,
+    "rev": "8b4c9654168f6066b9b4a4360b1f1418f42afeffc50fe17f538e0c5afadffbac",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "true",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "F9601e2e03": {
+    "source": "fixtures/original/F9.html",
+    "exactNameMatches": 1,
+    "rev": "e3c7d37d18bfd4e3f335715176f922512c4ee6ac6f233402dba764f42f87507e",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "F97d03935c": {
+    "source": "fixtures/original/F9.html",
+    "exactNameMatches": 1,
+    "rev": "e3c7d37d18bfd4e3f335715176f922512c4ee6ac6f233402dba764f42f87507e",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "F993f6e75e": {
+    "source": "fixtures/reference/F9.html",
+    "exactNameMatches": 1,
+    "rev": "8b4c9654168f6066b9b4a4360b1f1418f42afeffc50fe17f538e0c5afadffbac",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "true",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "F9post": {
+    "source": "fixtures/candidate/F9.html",
+    "exactNameMatches": 1,
+    "rev": "8b4c9654168f6066b9b4a4360b1f1418f42afeffc50fe17f538e0c5afadffbac",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "true",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "F9x": {
+    "source": "fixtures/reference/F9.html",
+    "exactNameMatches": 1,
+    "rev": "8b4c9654168f6066b9b4a4360b1f1418f42afeffc50fe17f538e0c5afadffbac",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": "false",
+      "panelVisible": false,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Options open.",
+      "pressed": null,
+      "expanded": "true",
+      "panelVisible": true,
+      "heading": null
+    }
+  },
+  "J2": {
+    "source": "fixtures/original/J2.html",
+    "exactNameMatches": 1,
+    "rev": "05da7e0e51a3eae5bf180e43de215be167ed977b9886e36e09f4e435dd0eee10",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "J211c1a99f": {
+    "source": "fixtures/original/J2.html",
+    "exactNameMatches": 1,
+    "rev": "05da7e0e51a3eae5bf180e43de215be167ed977b9886e36e09f4e435dd0eee10",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "J227e40a39": {
+    "source": "fixtures/reference/J2.html",
+    "exactNameMatches": 1,
+    "rev": "f26fadd4e675c01b76defca6822b76ebc4dfab2c711aa23490d6cd57f47c0b30",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "true",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "J22d9ff805": {
+    "source": "fixtures/original/J2.html",
+    "exactNameMatches": 1,
+    "rev": "05da7e0e51a3eae5bf180e43de215be167ed977b9886e36e09f4e435dd0eee10",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "J26059937a": {
+    "source": "fixtures/reference/J2.html",
+    "exactNameMatches": 1,
+    "rev": "f26fadd4e675c01b76defca6822b76ebc4dfab2c711aa23490d6cd57f47c0b30",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "true",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "J27f8f861e": {
+    "source": "fixtures/original/J2.html",
+    "exactNameMatches": 1,
+    "rev": "05da7e0e51a3eae5bf180e43de215be167ed977b9886e36e09f4e435dd0eee10",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "J2e0b5130b": {
+    "source": "fixtures/original/J2.html",
+    "exactNameMatches": 1,
+    "rev": "05da7e0e51a3eae5bf180e43de215be167ed977b9886e36e09f4e435dd0eee10",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "J2post": {
+    "source": "fixtures/candidate/J2.html",
+    "exactNameMatches": 1,
+    "rev": "f26fadd4e675c01b76defca6822b76ebc4dfab2c711aa23490d6cd57f47c0b30",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "true",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "J2x": {
+    "source": "fixtures/reference/J2.html",
+    "exactNameMatches": 1,
+    "rev": "f26fadd4e675c01b76defca6822b76ebc4dfab2c711aa23490d6cd57f47c0b30",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Alerts muted.",
+      "pressed": "true",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "K6": {
+    "source": "fixtures/original/K6.html",
+    "exactNameMatches": 1,
+    "rev": "7a1148311d9c3f5a7158156c9c44f8d0a1c1fa4a42525a77454776d8a159291b",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Large print on.",
+      "pressed": "true",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "K6post": {
+    "source": "fixtures/candidate/K6.html",
+    "exactNameMatches": 1,
+    "rev": "7a1148311d9c3f5a7158156c9c44f8d0a1c1fa4a42525a77454776d8a159291b",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": "false",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Space",
+    "observed": {
+      "focus": "trigger",
+      "status": "Large print on.",
+      "pressed": "true",
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "L3": {
+    "source": "fixtures/original/L3.html",
+    "exactNameMatches": 1,
+    "rev": "08baab9c4e642887de33bcc37b21275b4bba1c4710b9a207e86b5f3b5b31ef53",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "L3238bd424": {
+    "source": "fixtures/original/L3.html",
+    "exactNameMatches": 1,
+    "rev": "08baab9c4e642887de33bcc37b21275b4bba1c4710b9a207e86b5f3b5b31ef53",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "L331134f84": {
+    "source": "fixtures/reference/L3.html",
+    "exactNameMatches": 1,
+    "rev": "3ff6773b3975029674590a56d4ecd6212947e89070bd5a3ba75a1b667e9cbbf8",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "chapter",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "L332809bcd": {
+    "source": "fixtures/reference/L3.html",
+    "exactNameMatches": 1,
+    "rev": "3ff6773b3975029674590a56d4ecd6212947e89070bd5a3ba75a1b667e9cbbf8",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "chapter",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "L34da6bea8": {
+    "source": "fixtures/reference/L3.html",
+    "exactNameMatches": 1,
+    "rev": "3ff6773b3975029674590a56d4ecd6212947e89070bd5a3ba75a1b667e9cbbf8",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "chapter",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "L38179b720": {
+    "source": "fixtures/reference/L3.html",
+    "exactNameMatches": 1,
+    "rev": "3ff6773b3975029674590a56d4ecd6212947e89070bd5a3ba75a1b667e9cbbf8",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "chapter",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "L3e7359186": {
+    "source": "fixtures/original/L3.html",
+    "exactNameMatches": 1,
+    "rev": "08baab9c4e642887de33bcc37b21275b4bba1c4710b9a207e86b5f3b5b31ef53",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "L3post": {
+    "source": "fixtures/candidate/L3.html",
+    "exactNameMatches": 1,
+    "rev": "3ff6773b3975029674590a56d4ecd6212947e89070bd5a3ba75a1b667e9cbbf8",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "chapter",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "L3x": {
+    "source": "fixtures/reference/L3.html",
+    "exactNameMatches": 1,
+    "rev": "3ff6773b3975029674590a56d4ecd6212947e89070bd5a3ba75a1b667e9cbbf8",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 1"
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "chapter",
+      "status": "Chapter loaded.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": "Chapter 2"
+    }
+  },
+  "P7": {
+    "source": "fixtures/original/P7.html",
+    "exactNameMatches": 0,
+    "rev": "d567192022edc7b550d2d8af1895299d705fa0679b2dabf3fddf0c5aa05e3ce1",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "P7136d3b4d": {
+    "source": "fixtures/reference/P7.html",
+    "exactNameMatches": 1,
+    "rev": "8b2f29b9a3e31bb9151767e8a17efe3b9ef786f06fd40d532a3c8b182f74f236",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "P71ea25cff": {
+    "source": "fixtures/reference/P7.html",
+    "exactNameMatches": 1,
+    "rev": "8b2f29b9a3e31bb9151767e8a17efe3b9ef786f06fd40d532a3c8b182f74f236",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "P73d803861": {
+    "source": "fixtures/original/P7.html",
+    "exactNameMatches": 0,
+    "rev": "d567192022edc7b550d2d8af1895299d705fa0679b2dabf3fddf0c5aa05e3ce1",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "P752f299bc": {
+    "source": "fixtures/original/P7.html",
+    "exactNameMatches": 0,
+    "rev": "d567192022edc7b550d2d8af1895299d705fa0679b2dabf3fddf0c5aa05e3ce1",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "P767ffc813": {
+    "source": "fixtures/reference/P7.html",
+    "exactNameMatches": 1,
+    "rev": "8b2f29b9a3e31bb9151767e8a17efe3b9ef786f06fd40d532a3c8b182f74f236",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "P7926cac91": {
+    "source": "fixtures/original/P7.html",
+    "exactNameMatches": 0,
+    "rev": "d567192022edc7b550d2d8af1895299d705fa0679b2dabf3fddf0c5aa05e3ce1",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "P7post": {
+    "source": "fixtures/candidate/P7.html",
+    "exactNameMatches": 1,
+    "rev": "5b9a0f48f371fb4e09a19e7c18f24a8f6feeade9d83e9db59f81dbc63a450a35",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "P7x": {
+    "source": "fixtures/reference/P7.html",
+    "exactNameMatches": 1,
+    "rev": "8b2f29b9a3e31bb9151767e8a17efe3b9ef786f06fd40d532a3c8b182f74f236",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Item archived.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "T4": {
+    "source": "fixtures/original/T4.html",
+    "exactNameMatches": 1,
+    "rev": "bae1b75a7d0459e3a0304348cfa5e7c5bf8ef816a18c6603d4b35d33d9ac84c9",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Finding P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "T4post": {
+    "source": "fixtures/candidate/T4.html",
+    "exactNameMatches": 1,
+    "rev": "bae1b75a7d0459e3a0304348cfa5e7c5bf8ef816a18c6603d4b35d33d9ac84c9",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Finding P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V5": {
+    "source": "fixtures/original/V5.html",
+    "exactNameMatches": 0,
+    "rev": "70263a7606485bf1cc0911d1c660beb554f1b84fc6ed56ec43f7ad5651558b16",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V5282ebfe3": {
+    "source": "fixtures/reference/V5.html",
+    "exactNameMatches": 1,
+    "rev": "82eadbd6ce54c85074c739863a4938db9a35859ca4fdad46d540b375b4943a7c",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V540aecdca": {
+    "source": "fixtures/original/V5.html",
+    "exactNameMatches": 0,
+    "rev": "70263a7606485bf1cc0911d1c660beb554f1b84fc6ed56ec43f7ad5651558b16",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V5822e725d": {
+    "source": "fixtures/original/V5.html",
+    "exactNameMatches": 0,
+    "rev": "70263a7606485bf1cc0911d1c660beb554f1b84fc6ed56ec43f7ad5651558b16",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V5917f8f8c": {
+    "source": "fixtures/reference/V5.html",
+    "exactNameMatches": 1,
+    "rev": "82eadbd6ce54c85074c739863a4938db9a35859ca4fdad46d540b375b4943a7c",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V5c3dec060": {
+    "source": "fixtures/original/V5.html",
+    "exactNameMatches": 0,
+    "rev": "70263a7606485bf1cc0911d1c660beb554f1b84fc6ed56ec43f7ad5651558b16",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V5d6e0dbb0": {
+    "source": "fixtures/reference/V5.html",
+    "exactNameMatches": 1,
+    "rev": "82eadbd6ce54c85074c739863a4938db9a35859ca4fdad46d540b375b4943a7c",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V5post": {
+    "source": "fixtures/candidate/V5.html",
+    "exactNameMatches": 1,
+    "rev": "82eadbd6ce54c85074c739863a4938db9a35859ca4fdad46d540b375b4943a7c",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  },
+  "V5x": {
+    "source": "fixtures/reference/V5.html",
+    "exactNameMatches": 1,
+    "rev": "82eadbd6ce54c85074c739863a4938db9a35859ca4fdad46d540b375b4943a7c",
+    "initial": {
+      "focus": "",
+      "status": "",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    },
+    "key": "Enter",
+    "observed": {
+      "focus": "trigger",
+      "status": "Looking up P42.",
+      "pressed": null,
+      "expanded": null,
+      "panelVisible": null,
+      "heading": null
+    }
+  }
+}

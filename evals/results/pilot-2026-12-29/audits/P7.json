@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "reportType": "audit",
+  "runId": "edf4ba72-bca5-432f-9a4a-e1e70df17925",
+  "timestamp": "2026-12-29T14:16:36.709Z",
+  "requestedUrl": "http://127.0.0.1:43572/card/P7",
+  "finalUrl": "http://127.0.0.1:43572/card/P7",
+  "route": "/app/P7",
+  "stateLabel": "ready",
+  "pageTitle": "Archive desk",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "browser": {
+    "name": "chromium",
+    "version": "156.0.0.0"
+  },
+  "engine": {
+    "name": "axe-core",
+    "version": "4.13.0"
+  },
+  "configuredWcagTags": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa",
+    "wcag22aa"
+  ],
+  "selectors": {
+    "include": [],
+    "exclude": []
+  },
+  "authenticationMode": "none",
+  "findings": [
+    {
+      "fingerprint": "405dc1d7c80b03f172bb9567275b92d6",
+      "ruleId": "button-name",
+      "ruleSource": "axe-core",
+      "impact": "critical",
+      "wcagMappings": [
+        {
+          "id": "wcag2a",
+          "source": "axe-core"
+        },
+        {
+          "id": "wcag412",
+          "source": "axe-core"
+        }
+      ],
+      "ruleTags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "description": "Ensure buttons have discernible text",
+      "target": "#trigger",
+      "normalizedTarget": "#trigger",
+      "htmlEvidence": "<button id=\"trigger\"><span aria-hidden=\"true\">Archive item</span></button>",
+      "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/button-name?application=axeAPI",
+      "pageLabel": "ready",
+      "detectedBy": "automated",
+      "lifecycle": "remaining"
+    }
+  ],
+  "manualReview": [
+    {
+      "id": "meaning-and-alternatives",
+      "description": "Review whether labels, names, alternatives, and instructions convey the intended meaning.",
+      "reason": "The deterministic engine can detect some missing markup but cannot determine product meaning.",
+      "status": "required"
+    },
+    {
+      "id": "keyboard-and-focus",
+      "description": "Complete the relevant task with a keyboard and assess focus visibility and order.",
+      "reason": "Static rule evaluation does not establish usable interaction behavior.",
+      "status": "required"
+    },
+    {
+      "id": "assistive-technology",
+      "description": "Test representative tasks with real assistive technologies and disabled users where practical.",
+      "reason": "Browser automation is not equivalent to lived user or assistive-technology evidence.",
+      "status": "required"
+    }
+  ],
+  "executionErrors": [],
+  "partialResultReasons": [],
+  "complete": true,
+  "disclaimer": "Automated and agent-assisted testing identifies a subset of accessibility barriers. This result is not a declaration of WCAG conformance."
+}

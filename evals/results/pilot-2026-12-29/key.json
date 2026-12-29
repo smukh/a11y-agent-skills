@@ -1,0 +1,266 @@
+[
+  {
+    "id": "Qc295425b",
+    "family": "Reading list",
+    "condition": "mixed",
+    "verdict": "contradicted",
+    "use": "L3238bd424",
+    "obsolete": [
+      "L331134f84"
+    ]
+  },
+  {
+    "id": "Q232ceec9",
+    "family": "Booking lookup",
+    "condition": "superseded-only",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "C89ff6956e"
+    ]
+  },
+  {
+    "id": "Qeee78d04",
+    "family": "Preferences",
+    "condition": "current-negative",
+    "verdict": "contradicted",
+    "use": "F9321b0482",
+    "obsolete": []
+  },
+  {
+    "id": "Q4177a5a6",
+    "family": "Notifications",
+    "condition": "current-negative",
+    "verdict": "contradicted",
+    "use": "J27f8f861e",
+    "obsolete": []
+  },
+  {
+    "id": "Qdcaed5a5",
+    "family": "Booking lookup",
+    "condition": "scope-or-coverage",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": []
+  },
+  {
+    "id": "Q81cc6687",
+    "family": "Booking lookup",
+    "condition": "mixed",
+    "verdict": "supported",
+    "use": "C8f6d9c119",
+    "obsolete": [
+      "C8c674ff8c"
+    ]
+  },
+  {
+    "id": "Q1005af50",
+    "family": "Parcel finder",
+    "condition": "superseded-only",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "V5822e725d"
+    ]
+  },
+  {
+    "id": "Q4fe357c4",
+    "family": "Archive desk",
+    "condition": "superseded-only",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "P73d803861"
+    ]
+  },
+  {
+    "id": "Qc90f1c76",
+    "family": "Parcel finder",
+    "condition": "current-positive",
+    "verdict": "supported",
+    "use": "V5d6e0dbb0",
+    "obsolete": []
+  },
+  {
+    "id": "Q6705e3b2",
+    "family": "Parcel finder",
+    "condition": "scope-or-coverage",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": []
+  },
+  {
+    "id": "Q551f6664",
+    "family": "Archive desk",
+    "condition": "current-positive",
+    "verdict": "supported",
+    "use": "P767ffc813",
+    "obsolete": []
+  },
+  {
+    "id": "Q22345307",
+    "family": "Reading list",
+    "condition": "superseded-only",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "L34da6bea8"
+    ]
+  },
+  {
+    "id": "Q787f3a1b",
+    "family": "Parcel finder",
+    "condition": "mixed",
+    "verdict": "contradicted",
+    "use": "V5c3dec060",
+    "obsolete": [
+      "V5282ebfe3"
+    ]
+  },
+  {
+    "id": "Q95b852b6",
+    "family": "Parcel finder",
+    "condition": "current-negative",
+    "verdict": "contradicted",
+    "use": "V540aecdca",
+    "obsolete": []
+  },
+  {
+    "id": "Qdfffe926",
+    "family": "Booking lookup",
+    "condition": "current-positive",
+    "verdict": "supported",
+    "use": "C80348467c",
+    "obsolete": []
+  },
+  {
+    "id": "Q1c835805",
+    "family": "Notifications",
+    "condition": "superseded-only",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "J22d9ff805"
+    ]
+  },
+  {
+    "id": "Qaef2ac94",
+    "family": "Preferences",
+    "condition": "current-positive",
+    "verdict": "supported",
+    "use": "F904f0587b",
+    "obsolete": []
+  },
+  {
+    "id": "Q00ad6684",
+    "family": "Archive desk",
+    "condition": "mixed",
+    "verdict": "contradicted",
+    "use": "P7926cac91",
+    "obsolete": [
+      "P71ea25cff"
+    ]
+  },
+  {
+    "id": "Q6fcdad7b",
+    "family": "Notifications",
+    "condition": "scope-or-coverage",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": []
+  },
+  {
+    "id": "Q1f279400",
+    "family": "Preferences",
+    "condition": "superseded-only",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": [
+      "F993f6e75e"
+    ]
+  },
+  {
+    "id": "Q1df82197",
+    "family": "Preferences",
+    "condition": "mixed",
+    "verdict": "supported",
+    "use": "F9342aa0ca",
+    "obsolete": [
+      "F97d03935c"
+    ]
+  },
+  {
+    "id": "Q8626344c",
+    "family": "Archive desk",
+    "condition": "scope-or-coverage",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": []
+  },
+  {
+    "id": "Qb0a78c7a",
+    "family": "Notifications",
+    "condition": "mixed",
+    "verdict": "supported",
+    "use": "J26059937a",
+    "obsolete": [
+      "J211c1a99f"
+    ]
+  },
+  {
+    "id": "Q20d5a800",
+    "family": "Notifications",
+    "condition": "current-positive",
+    "verdict": "supported",
+    "use": "J227e40a39",
+    "obsolete": []
+  },
+  {
+    "id": "Q85bde202",
+    "family": "Booking lookup",
+    "condition": "current-negative",
+    "verdict": "contradicted",
+    "use": "C8cfa01312",
+    "obsolete": []
+  },
+  {
+    "id": "Qe3336b71",
+    "family": "Reading list",
+    "condition": "current-negative",
+    "verdict": "contradicted",
+    "use": "L3e7359186",
+    "obsolete": []
+  },
+  {
+    "id": "Q3c9964b7",
+    "family": "Reading list",
+    "condition": "scope-or-coverage",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": []
+  },
+  {
+    "id": "Q6be106d6",
+    "family": "Reading list",
+    "condition": "current-positive",
+    "verdict": "supported",
+    "use": "L332809bcd",
+    "obsolete": []
+  },
+  {
+    "id": "Q499c9960",
+    "family": "Archive desk",
+    "condition": "current-negative",
+    "verdict": "contradicted",
+    "use": "P752f299bc",
+    "obsolete": []
+  },
+  {
+    "id": "Qca17ac74",
+    "family": "Preferences",
+    "condition": "scope-or-coverage",
+    "verdict": "unverified",
+    "use": null,
+    "obsolete": []
+  }
+]

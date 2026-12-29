@@ -1,5 +1,12 @@
 # @a11y-agent/github-action
 
+## 0.4.0
+
+### Minor Changes
+
+- Align the Action package with the 0.4.0 collection. Action inputs and runtime
+  behavior are unchanged.
+
 ## 0.3.0
 
 ### Minor Changes

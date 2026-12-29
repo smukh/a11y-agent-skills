@@ -71,7 +71,7 @@ const scanShape = {
 };
 
 export function createServer(): McpServer {
-  const server = new McpServer({ name: "a11y-agent", version: "0.3.0" });
+  const server = new McpServer({ name: "a11y-agent", version: "0.4.0" });
 
   server.registerTool(
     "scan_page",
