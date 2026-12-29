@@ -65,7 +65,7 @@ describe("repository contracts", () => {
       json("fixtures/react/package.json")
     ]);
     expect(new Set(manifests.map((manifest) => manifest.version))).toEqual(
-      new Set(["0.2.0"])
+      new Set(["0.3.0"])
     );
   });
 

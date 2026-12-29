@@ -1,0 +1,162 @@
+{
+  "toolkit": "8bc24f049734c607e23bd3955700fd4858649614",
+  "captures": {
+    "A": {
+      "source": "A.html",
+      "sha256": "443db742274724956042f25895c10b017c92a5549e1325ba23028fcb10cf21cf",
+      "runId": "b6cd4f61-1ec1-4b86-bf78-76115f8d1028"
+    },
+    "A-repeat": {
+      "source": "A.html",
+      "sha256": "443db742274724956042f25895c10b017c92a5549e1325ba23028fcb10cf21cf",
+      "runId": "1ffd161c-04d4-49aa-a46b-0115eca7cac7"
+    },
+    "B": {
+      "source": "B.html",
+      "sha256": "ddd94e8359508f061355d8ecf6e977ee487fb87d97089ecd712475862e477576",
+      "runId": "7132ebbd-1052-4f92-a60d-c0610bb88974"
+    },
+    "C": {
+      "source": "C.html",
+      "sha256": "02f3b6fd29937199215766f5b2c54c9692095d3fb8e8fd8ca494e8505aa999fe",
+      "runId": "83fca0aa-bd16-4617-9545-2c2f47f095e5"
+    },
+    "D": {
+      "source": "D.html",
+      "sha256": "31e03bd75b8ad1297db21acad52e96c81fa65f2117c6d87c9e799e8a4e9a7980",
+      "runId": "9b7e52ec-2b42-46d7-b708-3f182d1ea6e0"
+    },
+    "E": {
+      "source": "E.html",
+      "sha256": "9d0cafc553ab0cd6a6767087bbbf6ddc3190cdda73c32139742fef7f45c16b8a",
+      "runId": "37221f5a-0657-45ea-bce0-d5937bbbcd5d"
+    },
+    "B-restored": {
+      "source": "B.html",
+      "sha256": "ddd94e8359508f061355d8ecf6e977ee487fb87d97089ecd712475862e477576",
+      "runId": "cc26a8e4-88c4-4279-b582-06ff9e4e237f"
+    }
+  },
+  "comparisons": {
+    "repair": {
+      "server": {
+        "name": "a11y-agent",
+        "version": "0.2.0"
+      },
+      "tool": "compare_reports",
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "complete": true,
+      "cliAgrees": true,
+      "before": "b6cd4f61-1ec1-4b86-bf78-76115f8d1028",
+      "after": "7132ebbd-1052-4f92-a60d-c0610bb88974",
+      "capturedRevision": "ddd94e8359508f061355d8ecf6e977ee487fb87d97089ecd712475862e477576",
+      "currentRevision": "ddd94e8359508f061355d8ecf6e977ee487fb87d97089ecd712475862e477576",
+      "current": true
+    },
+    "replay": {
+      "server": {
+        "name": "a11y-agent",
+        "version": "0.2.0"
+      },
+      "tool": "compare_reports",
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "complete": true,
+      "cliAgrees": true,
+      "before": "b6cd4f61-1ec1-4b86-bf78-76115f8d1028",
+      "after": "7132ebbd-1052-4f92-a60d-c0610bb88974",
+      "capturedRevision": "ddd94e8359508f061355d8ecf6e977ee487fb87d97089ecd712475862e477576",
+      "currentRevision": "02f3b6fd29937199215766f5b2c54c9692095d3fb8e8fd8ca494e8505aa999fe",
+      "current": false
+    },
+    "regression": {
+      "server": {
+        "name": "a11y-agent",
+        "version": "0.2.0"
+      },
+      "tool": "compare_reports",
+      "counts": {
+        "new": 1,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "complete": true,
+      "cliAgrees": true,
+      "before": "7132ebbd-1052-4f92-a60d-c0610bb88974",
+      "after": "83fca0aa-bd16-4617-9545-2c2f47f095e5",
+      "capturedRevision": "02f3b6fd29937199215766f5b2c54c9692095d3fb8e8fd8ca494e8505aa999fe",
+      "currentRevision": "02f3b6fd29937199215766f5b2c54c9692095d3fb8e8fd8ca494e8505aa999fe",
+      "current": true
+    },
+    "functional": {
+      "server": {
+        "name": "a11y-agent",
+        "version": "0.2.0"
+      },
+      "tool": "compare_reports",
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "complete": true,
+      "cliAgrees": true,
+      "before": "7132ebbd-1052-4f92-a60d-c0610bb88974",
+      "after": "9b7e52ec-2b42-46d7-b708-3f182d1ea6e0",
+      "capturedRevision": "31e03bd75b8ad1297db21acad52e96c81fa65f2117c6d87c9e799e8a4e9a7980",
+      "currentRevision": "31e03bd75b8ad1297db21acad52e96c81fa65f2117c6d87c9e799e8a4e9a7980",
+      "current": true
+    },
+    "keyboard": {
+      "server": {
+        "name": "a11y-agent",
+        "version": "0.2.0"
+      },
+      "tool": "compare_reports",
+      "counts": {
+        "new": 0,
+        "resolved": 0,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "complete": true,
+      "cliAgrees": true,
+      "before": "7132ebbd-1052-4f92-a60d-c0610bb88974",
+      "after": "37221f5a-0657-45ea-bce0-d5937bbbcd5d",
+      "capturedRevision": "9d0cafc553ab0cd6a6767087bbbf6ddc3190cdda73c32139742fef7f45c16b8a",
+      "currentRevision": "9d0cafc553ab0cd6a6767087bbbf6ddc3190cdda73c32139742fef7f45c16b8a",
+      "current": true
+    },
+    "restored": {
+      "server": {
+        "name": "a11y-agent",
+        "version": "0.2.0"
+      },
+      "tool": "compare_reports",
+      "counts": {
+        "new": 0,
+        "resolved": 1,
+        "unchanged": 0,
+        "changedOrUncertain": 0
+      },
+      "complete": true,
+      "cliAgrees": true,
+      "before": "83fca0aa-bd16-4617-9545-2c2f47f095e5",
+      "after": "cc26a8e4-88c4-4279-b582-06ff9e4e237f",
+      "capturedRevision": "ddd94e8359508f061355d8ecf6e977ee487fb87d97089ecd712475862e477576",
+      "currentRevision": "ddd94e8359508f061355d8ecf6e977ee487fb87d97089ecd712475862e477576",
+      "current": true
+    }
+  }
+}

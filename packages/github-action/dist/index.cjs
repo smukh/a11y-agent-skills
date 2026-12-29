@@ -627,7 +627,7 @@ module.exports = require("zlib");
 /************************************************************************/
 var __webpack_exports__ = {};
 
-void Promise.all(/* import() */[__nccwpck_require__.e(484), __nccwpck_require__.e(785)]).then(__nccwpck_require__.bind(__nccwpck_require__, 72785)).catch((error) => {
+void Promise.all(/* import() */[__nccwpck_require__.e(875), __nccwpck_require__.e(785)]).then(__nccwpck_require__.bind(__nccwpck_require__, 72785)).catch((error) => {
   process.stderr.write(
     `a11y-agent Action: ${error instanceof Error ? error.message : "startup failed"}\n`
   );

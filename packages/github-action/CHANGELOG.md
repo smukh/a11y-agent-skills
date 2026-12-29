@@ -1,5 +1,11 @@
 # @a11y-agent/github-action
 
+## 0.3.0
+
+### Minor Changes
+
+- Update artifact handling dependencies and rebuild the bundled Node 24 action.
+
 ## 0.2.0
 
 ### Minor Changes

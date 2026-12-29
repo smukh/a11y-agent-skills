@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Checkout Form</title>
+    <style>
+      body { font: 20px system-ui; margin: 3rem; color: #172637; }
+      button, input { font: inherit; padding: .5rem; }
+      button { color: white; background: #164566; }
+      :focus-visible { outline: 3px solid #b33900; outline-offset: 3px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Checkout</h1>
+      <form>
+        <span>Discount code</span>
+        <input id="discount" name="discount" />
+        <button type="submit">Apply</button>
+      </form>
+      <p role="status"></p>
+    </main>
+    <script>
+      document.querySelector("form").onsubmit = (event) => {
+        event.preventDefault();
+        document.querySelector('[role="status"]').textContent =
+          document.querySelector("#discount").value === "SAVE10"
+            ? "10% discount applied."
+            : "Code not recognized.";
+      };
+    </script>
+  </body>
+</html>

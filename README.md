@@ -1,7 +1,7 @@
 # a11y-agent-skills
 
 <p>
-  <a href="https://github.com/smukh/a11y-agent-skills/tree/main/skills"><img alt="Skills: 7" src="https://img.shields.io/badge/skills-7-1f6feb"></a>
+  <a href="https://github.com/smukh/a11y-agent-skills/tree/main/skills"><img alt="Skills: 12" src="https://img.shields.io/badge/skills-12-1f6feb"></a>
   <a href="https://agentskills.io/specification"><img alt="Format: Agent Skills" src="https://img.shields.io/badge/format-Agent%20Skills-6f42c1"></a>
   <a href="https://www.npmjs.com/package/@a11y-agent/core"><img alt="npm version" src="https://img.shields.io/npm/v/@a11y-agent/core?label=npm"></a>
   <a href="https://github.com/smukh/a11y-agent-skills/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/smukh/a11y-agent-skills"></a>
@@ -22,6 +22,11 @@ AI. Twelve portable Agent Skills guide coding agents through reproducible
 evidence, conservative source fixes, scoped verification, and durable regression
 tests. Framework-independent Playwright and axe-core packages provide the
 deterministic core; React is the first tested framework fixture.
+
+**[Version 0.3.0](docs/releases/0.3.0.md)** adds a
+[checkout replay](docs/CHECKOUT-EVIDENCE.md) that shows why a clean scan can
+miss a broken Enter shortcut. Run `pnpm eval:checkout` after building from
+source.
 
 ## One complete workflow
 
@@ -158,6 +163,13 @@ serialized, and credential-shaped output is redacted. Reports still contain
 bounded page evidence and must be handled as potentially sensitive artifacts.
 Loopback URLs are treated as an explicit local target; other private networks
 require `--allow-private-network`.
+
+## Can a previous fix still be trusted?
+
+[Replay a checkout repair](docs/CHECKOUT-EVIDENCE.md) through the CLI and MCP.
+The example shows how an old report can describe the wrong build and why a
+keyboard task can still fail after a clean scan. It includes captured reports
+and a Playwright regression test.
 
 ## What this can determine
 

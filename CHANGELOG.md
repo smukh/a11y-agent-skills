@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+Replay a checkout repair through the CLI and MCP server, flag outdated source
+evidence and test keyboard submission in five browser fixtures. Includes
+dependency updates and rebuilt runtime bundles. See the
+[release details](docs/releases/0.3.0.md).
+
 ## 0.2.0
 
 Five specialist skills bring the collection to twelve. Added paired behavioral

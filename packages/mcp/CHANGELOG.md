@@ -1,5 +1,12 @@
 # @a11y-agent/mcp
 
+## 0.3.0
+
+### Minor Changes
+
+- Update the MCP SDK and Zod, rebuild the stdio bundle and verify server version
+  and comparison parity in the checkout replay.
+
 ## 0.2.0
 
 ### Minor Changes

@@ -1,6 +1,6 @@
 {
   "name": "a11y-agent-skills",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Verification-first accessibility engineering skills and deterministic tooling for coding agents.",
   "license": "MIT",
@@ -35,15 +35,16 @@
     "validate:skills": "tsx scripts/validate-skills.ts",
     "validate:repo": "tsx scripts/validate-repository.ts",
     "fixtures:serve": "tsx scripts/serve-fixtures.ts",
+    "eval:checkout": "node evals/checkout-replay.mjs",
     "eval": "tsx evals/run.ts",
-    "ci": "pnpm format:check && pnpm build && pnpm lint && pnpm typecheck && pnpm validate:skills && pnpm validate:repo && pnpm test",
+    "ci": "pnpm format:check && pnpm build && pnpm lint && pnpm typecheck && pnpm validate:skills && pnpm validate:repo && pnpm eval:checkout && pnpm test",
     "ci:release": "pnpm run ci && pnpm test:packages && pnpm test:skills-install"
   },
   "devDependencies": {
     "@a11y-agent/cli": "workspace:*",
     "@changesets/cli": "^2.29.7",
     "@eslint/js": "^9.35.0",
-    "@modelcontextprotocol/sdk": "^1.17.5",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@types/node": "^22.18.0",
     "eslint": "^9.35.0",
     "globals": "^16.3.0",
@@ -52,7 +53,7 @@
     "tsx": "^4.20.5",
     "typescript": "^5.9.2",
     "typescript-eslint": "^8.42.0",
-    "vitest": "^3.2.4",
+    "vitest": "4.1.12",
     "yaml": "^2.8.1"
   }
 }

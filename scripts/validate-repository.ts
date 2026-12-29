@@ -66,7 +66,7 @@ const packagePaths = [
 ];
 const manifests = await Promise.all(packagePaths.map(json));
 const versions = new Set(manifests.map((manifest) => manifest.version));
-if (versions.size !== 1 || !versions.has("0.2.0"))
+if (versions.size !== 1 || !versions.has("0.3.0"))
   errors.push(`versions drifted: ${[...versions].join(", ")}`);
 
 const actualSkills = (await readdir(resolve("skills"), { withFileTypes: true }))

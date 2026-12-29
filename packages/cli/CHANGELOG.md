@@ -1,5 +1,12 @@
 # @a11y-agent/cli
 
+## 0.3.0
+
+### Minor Changes
+
+- Report version 0.3.0 and exercise saved-report comparisons against MCP in the
+  checkout replay.
+
 ## 0.2.0
 
 ### Minor Changes

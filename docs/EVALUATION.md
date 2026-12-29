@@ -36,3 +36,10 @@ state and the scorer.
 See [the specialist evaluation guide](SPECIALIST-EVALUATION.md) for the five
 additional case families, agent prompts, deterministic behavioral coverage, and
 manual review boundaries.
+
+## Worked example
+
+The [checkout evidence walkthrough](CHECKOUT-EVIDENCE.md) separates a saved
+comparison, a source revision check and a fresh browser interaction. After
+building the workspace, run `pnpm eval:checkout` to compare the captured reports
+through the CLI and MCP server.

@@ -11,8 +11,8 @@ exports.modules = {
 var promises_ = __webpack_require__(51455);
 // EXTERNAL MODULE: external "node:path"
 var external_node_path_ = __webpack_require__(76760);
-// EXTERNAL MODULE: ../../node_modules/.pnpm/@actions+artifact@6.2.1_supports-color@7.2.0/node_modules/@actions/artifact/lib/artifact.js + 326 modules
-var lib_artifact = __webpack_require__(95960);
+// EXTERNAL MODULE: ../../node_modules/.pnpm/@actions+artifact@6.3.1_supports-color@7.2.0/node_modules/@actions/artifact/lib/artifact.js + 328 modules
+var lib_artifact = __webpack_require__(37615);
 // EXTERNAL MODULE: ../../node_modules/.pnpm/@actions+core@3.0.1/node_modules/@actions/core/lib/core.js + 11 modules
 var core = __webpack_require__(34785);
 // EXTERNAL MODULE: ../../node_modules/.pnpm/@axe-core+playwright@4.13.0_playwright-core@1.58.0/node_modules/@axe-core/playwright/dist/index.mjs
@@ -102,62 +102,62 @@ function createFindingFingerprint(input) {
     return (0,external_node_crypto_.createHash)("sha256").update(material).digest("hex").slice(0, 32);
 }
 //# sourceMappingURL=fingerprint.js.map
-// EXTERNAL MODULE: ../../node_modules/.pnpm/zod@4.5.4/node_modules/zod/v4/classic/schemas.js + 17 modules
-var schemas = __webpack_require__(34041);
+// EXTERNAL MODULE: ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/schemas.js + 17 modules
+var schemas = __webpack_require__(53221);
 ;// CONCATENATED MODULE: ../core/dist/schema.js
 
 
-const viewportSchema = schemas/* object */.Ik({
-    width: schemas/* number */.ai().int().min(200).max(7680),
-    height: schemas/* number */.ai().int().min(200).max(4320)
+const viewportSchema = schemas/* object */.Ikc({
+    width: schemas/* number */.aig().int().min(200).max(7680),
+    height: schemas/* number */.aig().int().min(200).max(4320)
 })
     .strict();
-const impactSchema = schemas/* enum */.k5([
+const impactSchema = schemas/* enum */.k5n([
     "minor",
     "moderate",
     "serious",
     "critical",
     "unknown"
 ]);
-const lifecycleSchema = schemas/* enum */.k5([
+const lifecycleSchema = schemas/* enum */.k5n([
     "new",
     "unchanged",
     "resolved",
     "remaining",
     "unverified"
 ]);
-const detectionSchema = schemas/* enum */.k5([
+const detectionSchema = schemas/* enum */.k5n([
     "automated",
     "heuristic",
     "manual-review"
 ]);
-const findingSchema = schemas/* object */.Ik({
-    fingerprint: schemas/* string */.Yj().regex(/^[a-f0-9]{32}$/),
-    ruleId: schemas/* string */.Yj().min(1),
-    ruleSource: schemas/* string */.Yj().min(1),
+const findingSchema = schemas/* object */.Ikc({
+    fingerprint: schemas/* string */.YjP().regex(/^[a-f0-9]{32}$/),
+    ruleId: schemas/* string */.YjP().min(1),
+    ruleSource: schemas/* string */.YjP().min(1),
     impact: impactSchema,
-    wcagMappings: schemas/* array */.YO(schemas/* object */.Ik({ id: schemas/* string */.Yj().min(1), source: schemas/* string */.Yj().min(1) }).strict()),
-    ruleTags: schemas/* array */.YO(schemas/* string */.Yj()),
-    description: schemas/* string */.Yj(),
-    target: schemas/* string */.Yj().min(1),
-    normalizedTarget: schemas/* string */.Yj().min(1),
-    htmlEvidence: schemas/* string */.Yj(),
-    failureSummary: schemas/* string */.Yj(),
-    helpUrl: schemas/* string */.Yj().url(),
-    pageLabel: schemas/* string */.Yj().min(1),
+    wcagMappings: schemas/* array */.YOg(schemas/* object */.Ikc({ id: schemas/* string */.YjP().min(1), source: schemas/* string */.YjP().min(1) }).strict()),
+    ruleTags: schemas/* array */.YOg(schemas/* string */.YjP()),
+    description: schemas/* string */.YjP(),
+    target: schemas/* string */.YjP().min(1),
+    normalizedTarget: schemas/* string */.YjP().min(1),
+    htmlEvidence: schemas/* string */.YjP(),
+    failureSummary: schemas/* string */.YjP(),
+    helpUrl: schemas/* string */.YjP().url(),
+    pageLabel: schemas/* string */.YjP().min(1),
     detectedBy: detectionSchema,
     lifecycle: lifecycleSchema
 })
     .strict();
-const manualReviewSchema = schemas/* object */.Ik({
-    id: schemas/* string */.Yj().min(1),
-    description: schemas/* string */.Yj().min(1),
-    reason: schemas/* string */.Yj().min(1),
-    status: schemas/* enum */.k5(["required", "completed", "not-applicable"])
+const manualReviewSchema = schemas/* object */.Ikc({
+    id: schemas/* string */.YjP().min(1),
+    description: schemas/* string */.YjP().min(1),
+    reason: schemas/* string */.YjP().min(1),
+    status: schemas/* enum */.k5n(["required", "completed", "not-applicable"])
 })
     .strict();
-const executionErrorSchema = schemas/* object */.Ik({
-    stage: schemas/* enum */.k5([
+const executionErrorSchema = schemas/* object */.Ikc({
+    stage: schemas/* enum */.k5n([
         "security",
         "navigation",
         "state",
@@ -165,147 +165,147 @@ const executionErrorSchema = schemas/* object */.Ik({
         "journey",
         "report"
     ]),
-    message: schemas/* string */.Yj().min(1),
-    recoverable: schemas/* boolean */.zM()
+    message: schemas/* string */.YjP().min(1),
+    recoverable: schemas/* boolean */.zMY()
 })
     .strict();
-const auditReportSchema = schemas/* object */.Ik({
-    schemaVersion: schemas/* literal */.eu(constants_SCHEMA_VERSION),
-    reportType: schemas/* literal */.eu("audit"),
-    runId: schemas/* string */.Yj().uuid(),
-    timestamp: schemas/* string */.Yj().datetime(),
-    requestedUrl: schemas/* string */.Yj().min(1),
-    finalUrl: schemas/* string */.Yj().min(1),
-    route: schemas/* string */.Yj().min(1),
-    stateLabel: schemas/* string */.Yj().min(1),
-    pageTitle: schemas/* string */.Yj(),
+const auditReportSchema = schemas/* object */.Ikc({
+    schemaVersion: schemas/* literal */.euz(constants_SCHEMA_VERSION),
+    reportType: schemas/* literal */.euz("audit"),
+    runId: schemas/* string */.YjP().uuid(),
+    timestamp: schemas/* string */.YjP().datetime(),
+    requestedUrl: schemas/* string */.YjP().min(1),
+    finalUrl: schemas/* string */.YjP().min(1),
+    route: schemas/* string */.YjP().min(1),
+    stateLabel: schemas/* string */.YjP().min(1),
+    pageTitle: schemas/* string */.YjP(),
     viewport: viewportSchema,
-    browser: schemas/* object */.Ik({ name: schemas/* string */.Yj().min(1), version: schemas/* string */.Yj().min(1) })
+    browser: schemas/* object */.Ikc({ name: schemas/* string */.YjP().min(1), version: schemas/* string */.YjP().min(1) })
         .strict(),
-    engine: schemas/* object */.Ik({ name: schemas/* string */.Yj().min(1), version: schemas/* string */.Yj().min(1) })
+    engine: schemas/* object */.Ikc({ name: schemas/* string */.YjP().min(1), version: schemas/* string */.YjP().min(1) })
         .strict(),
-    configuredWcagTags: schemas/* array */.YO(schemas/* string */.Yj()),
-    selectors: schemas/* object */.Ik({ include: schemas/* array */.YO(schemas/* string */.Yj()), exclude: schemas/* array */.YO(schemas/* string */.Yj()) })
+    configuredWcagTags: schemas/* array */.YOg(schemas/* string */.YjP()),
+    selectors: schemas/* object */.Ikc({ include: schemas/* array */.YOg(schemas/* string */.YjP()), exclude: schemas/* array */.YOg(schemas/* string */.YjP()) })
         .strict(),
-    authenticationMode: schemas/* enum */.k5([
+    authenticationMode: schemas/* enum */.k5n([
         "none",
         "headers",
         "storage-state",
         "headers-and-storage-state"
     ]),
-    findings: schemas/* array */.YO(findingSchema),
-    manualReview: schemas/* array */.YO(manualReviewSchema),
-    executionErrors: schemas/* array */.YO(executionErrorSchema),
-    partialResultReasons: schemas/* array */.YO(schemas/* string */.Yj()),
-    complete: schemas/* boolean */.zM(),
-    disclaimer: schemas/* literal */.eu(constants_NON_CONFORMANCE_DISCLAIMER)
+    findings: schemas/* array */.YOg(findingSchema),
+    manualReview: schemas/* array */.YOg(manualReviewSchema),
+    executionErrors: schemas/* array */.YOg(executionErrorSchema),
+    partialResultReasons: schemas/* array */.YOg(schemas/* string */.YjP()),
+    complete: schemas/* boolean */.zMY(),
+    disclaimer: schemas/* literal */.euz(constants_NON_CONFORMANCE_DISCLAIMER)
 })
     .strict();
-const changedFindingSchema = schemas/* object */.Ik({
+const changedFindingSchema = schemas/* object */.Ikc({
     before: findingSchema,
     after: findingSchema,
-    reason: schemas/* string */.Yj().min(1)
+    reason: schemas/* string */.YjP().min(1)
 })
     .strict();
-const comparisonReportSchema = schemas/* object */.Ik({
-    schemaVersion: schemas/* literal */.eu(constants_SCHEMA_VERSION),
-    reportType: schemas/* literal */.eu("comparison"),
-    runId: schemas/* string */.Yj().uuid(),
-    timestamp: schemas/* string */.Yj().datetime(),
-    requestedUrl: schemas/* string */.Yj().min(1),
-    finalUrl: schemas/* string */.Yj().min(1),
-    route: schemas/* string */.Yj().min(1),
-    stateLabel: schemas/* string */.Yj().min(1),
-    pageTitle: schemas/* string */.Yj(),
+const comparisonReportSchema = schemas/* object */.Ikc({
+    schemaVersion: schemas/* literal */.euz(constants_SCHEMA_VERSION),
+    reportType: schemas/* literal */.euz("comparison"),
+    runId: schemas/* string */.YjP().uuid(),
+    timestamp: schemas/* string */.YjP().datetime(),
+    requestedUrl: schemas/* string */.YjP().min(1),
+    finalUrl: schemas/* string */.YjP().min(1),
+    route: schemas/* string */.YjP().min(1),
+    stateLabel: schemas/* string */.YjP().min(1),
+    pageTitle: schemas/* string */.YjP(),
     viewport: viewportSchema,
-    browser: schemas/* object */.Ik({ name: schemas/* string */.Yj().min(1), version: schemas/* string */.Yj().min(1) })
+    browser: schemas/* object */.Ikc({ name: schemas/* string */.YjP().min(1), version: schemas/* string */.YjP().min(1) })
         .strict(),
-    engine: schemas/* object */.Ik({ name: schemas/* string */.Yj().min(1), version: schemas/* string */.Yj().min(1) })
+    engine: schemas/* object */.Ikc({ name: schemas/* string */.YjP().min(1), version: schemas/* string */.YjP().min(1) })
         .strict(),
-    configuredWcagTags: schemas/* array */.YO(schemas/* string */.Yj()),
-    selectors: schemas/* object */.Ik({ include: schemas/* array */.YO(schemas/* string */.Yj()), exclude: schemas/* array */.YO(schemas/* string */.Yj()) })
+    configuredWcagTags: schemas/* array */.YOg(schemas/* string */.YjP()),
+    selectors: schemas/* object */.Ikc({ include: schemas/* array */.YOg(schemas/* string */.YjP()), exclude: schemas/* array */.YOg(schemas/* string */.YjP()) })
         .strict(),
-    authenticationMode: schemas/* enum */.k5([
+    authenticationMode: schemas/* enum */.k5n([
         "none",
         "headers",
         "storage-state",
         "headers-and-storage-state"
     ]),
-    findings: schemas/* array */.YO(findingSchema),
-    manualReview: schemas/* array */.YO(manualReviewSchema),
-    executionErrors: schemas/* array */.YO(executionErrorSchema),
-    partialResultReasons: schemas/* array */.YO(schemas/* string */.Yj()),
-    complete: schemas/* boolean */.zM(),
-    beforeRunId: schemas/* string */.Yj().uuid(),
-    afterRunId: schemas/* string */.Yj().uuid(),
-    new: schemas/* array */.YO(findingSchema),
-    resolved: schemas/* array */.YO(findingSchema),
-    unchanged: schemas/* array */.YO(findingSchema),
-    changedOrUncertain: schemas/* array */.YO(changedFindingSchema),
-    counts: schemas/* object */.Ik({
-        new: schemas/* number */.ai().int(),
-        resolved: schemas/* number */.ai().int(),
-        unchanged: schemas/* number */.ai().int(),
-        changedOrUncertain: schemas/* number */.ai().int()
+    findings: schemas/* array */.YOg(findingSchema),
+    manualReview: schemas/* array */.YOg(manualReviewSchema),
+    executionErrors: schemas/* array */.YOg(executionErrorSchema),
+    partialResultReasons: schemas/* array */.YOg(schemas/* string */.YjP()),
+    complete: schemas/* boolean */.zMY(),
+    beforeRunId: schemas/* string */.YjP().uuid(),
+    afterRunId: schemas/* string */.YjP().uuid(),
+    new: schemas/* array */.YOg(findingSchema),
+    resolved: schemas/* array */.YOg(findingSchema),
+    unchanged: schemas/* array */.YOg(findingSchema),
+    changedOrUncertain: schemas/* array */.YOg(changedFindingSchema),
+    counts: schemas/* object */.Ikc({
+        new: schemas/* number */.aig().int(),
+        resolved: schemas/* number */.aig().int(),
+        unchanged: schemas/* number */.aig().int(),
+        changedOrUncertain: schemas/* number */.aig().int()
     })
         .strict(),
-    disclaimer: schemas/* literal */.eu(constants_NON_CONFORMANCE_DISCLAIMER)
+    disclaimer: schemas/* literal */.euz(constants_NON_CONFORMANCE_DISCLAIMER)
 })
     .strict();
-const schema_verificationReportSchema = schemas/* object */.Ik({
-    schemaVersion: schemas/* literal */.eu(constants_SCHEMA_VERSION),
-    reportType: schemas/* literal */.eu("verification"),
-    runId: schemas/* string */.Yj().uuid(),
-    timestamp: schemas/* string */.Yj().datetime(),
-    requestedUrl: schemas/* string */.Yj().min(1),
-    finalUrl: schemas/* string */.Yj().min(1),
-    route: schemas/* string */.Yj().min(1),
-    stateLabel: schemas/* string */.Yj().min(1),
-    pageTitle: schemas/* string */.Yj(),
+const schema_verificationReportSchema = schemas/* object */.Ikc({
+    schemaVersion: schemas/* literal */.euz(constants_SCHEMA_VERSION),
+    reportType: schemas/* literal */.euz("verification"),
+    runId: schemas/* string */.YjP().uuid(),
+    timestamp: schemas/* string */.YjP().datetime(),
+    requestedUrl: schemas/* string */.YjP().min(1),
+    finalUrl: schemas/* string */.YjP().min(1),
+    route: schemas/* string */.YjP().min(1),
+    stateLabel: schemas/* string */.YjP().min(1),
+    pageTitle: schemas/* string */.YjP(),
     viewport: viewportSchema,
-    browser: schemas/* object */.Ik({ name: schemas/* string */.Yj().min(1), version: schemas/* string */.Yj().min(1) })
+    browser: schemas/* object */.Ikc({ name: schemas/* string */.YjP().min(1), version: schemas/* string */.YjP().min(1) })
         .strict(),
-    engine: schemas/* object */.Ik({ name: schemas/* string */.Yj().min(1), version: schemas/* string */.Yj().min(1) })
+    engine: schemas/* object */.Ikc({ name: schemas/* string */.YjP().min(1), version: schemas/* string */.YjP().min(1) })
         .strict(),
-    configuredWcagTags: schemas/* array */.YO(schemas/* string */.Yj()),
-    selectors: schemas/* object */.Ik({ include: schemas/* array */.YO(schemas/* string */.Yj()), exclude: schemas/* array */.YO(schemas/* string */.Yj()) })
+    configuredWcagTags: schemas/* array */.YOg(schemas/* string */.YjP()),
+    selectors: schemas/* object */.Ikc({ include: schemas/* array */.YOg(schemas/* string */.YjP()), exclude: schemas/* array */.YOg(schemas/* string */.YjP()) })
         .strict(),
-    authenticationMode: schemas/* enum */.k5([
+    authenticationMode: schemas/* enum */.k5n([
         "none",
         "headers",
         "storage-state",
         "headers-and-storage-state"
     ]),
-    findings: schemas/* array */.YO(findingSchema),
-    manualReview: schemas/* array */.YO(manualReviewSchema),
-    executionErrors: schemas/* array */.YO(executionErrorSchema),
-    partialResultReasons: schemas/* array */.YO(schemas/* string */.Yj()),
-    complete: schemas/* boolean */.zM(),
-    status: schemas/* enum */.k5(["verified", "unverified"]),
-    stateReproduced: schemas/* boolean */.zM(),
-    originalFingerprints: schemas/* array */.YO(schemas/* string */.Yj()),
-    absentFingerprints: schemas/* array */.YO(schemas/* string */.Yj()),
-    remainingFingerprints: schemas/* array */.YO(schemas/* string */.Yj()),
-    newSeriousOrCritical: schemas/* array */.YO(findingSchema),
-    evidence: schemas/* object */.Ik({
-        baselineRunId: schemas/* string */.Yj().uuid(),
-        afterRunId: schemas/* string */.Yj().uuid().optional(),
-        route: schemas/* string */.Yj(),
-        stateLabel: schemas/* string */.Yj()
+    findings: schemas/* array */.YOg(findingSchema),
+    manualReview: schemas/* array */.YOg(manualReviewSchema),
+    executionErrors: schemas/* array */.YOg(executionErrorSchema),
+    partialResultReasons: schemas/* array */.YOg(schemas/* string */.YjP()),
+    complete: schemas/* boolean */.zMY(),
+    status: schemas/* enum */.k5n(["verified", "unverified"]),
+    stateReproduced: schemas/* boolean */.zMY(),
+    originalFingerprints: schemas/* array */.YOg(schemas/* string */.YjP()),
+    absentFingerprints: schemas/* array */.YOg(schemas/* string */.YjP()),
+    remainingFingerprints: schemas/* array */.YOg(schemas/* string */.YjP()),
+    newSeriousOrCritical: schemas/* array */.YOg(findingSchema),
+    evidence: schemas/* object */.Ikc({
+        baselineRunId: schemas/* string */.YjP().uuid(),
+        afterRunId: schemas/* string */.YjP().uuid().optional(),
+        route: schemas/* string */.YjP(),
+        stateLabel: schemas/* string */.YjP()
     })
         .strict(),
-    reasons: schemas/* array */.YO(schemas/* string */.Yj()),
+    reasons: schemas/* array */.YOg(schemas/* string */.YjP()),
     comparison: comparisonReportSchema.optional(),
     after: auditReportSchema.optional(),
-    disclaimer: schemas/* literal */.eu(constants_NON_CONFORMANCE_DISCLAIMER)
+    disclaimer: schemas/* literal */.euz(constants_NON_CONFORMANCE_DISCLAIMER)
 })
     .strict();
-const targetSchema = schemas/* union */.KC([
-    schemas/* object */.Ik({ selector: schemas/* string */.Yj().min(1) }).strict(),
-    schemas/* object */.Ik({ role: schemas/* string */.Yj().min(1), name: schemas/* string */.Yj().min(1).optional() })
+const targetSchema = schemas/* union */.KCZ([
+    schemas/* object */.Ikc({ selector: schemas/* string */.YjP().min(1) }).strict(),
+    schemas/* object */.Ikc({ role: schemas/* string */.YjP().min(1), name: schemas/* string */.YjP().min(1).optional() })
         .strict()
 ]);
-const keySchema = schemas/* enum */.k5([
+const keySchema = schemas/* enum */.k5n([
     "Tab",
     "Shift+Tab",
     "Enter",
@@ -316,92 +316,92 @@ const keySchema = schemas/* enum */.k5([
     "ArrowLeft",
     "ArrowRight"
 ]);
-const journeyActionSchema = schemas/* discriminatedUnion */.gM("type", [
-    schemas/* object */.Ik({ type: schemas/* literal */.eu("navigate"), url: schemas/* string */.Yj().url() }).strict(),
-    schemas/* object */.Ik({ type: schemas/* literal */.eu("click"), target: targetSchema }).strict(),
-    schemas/* object */.Ik({ type: schemas/* literal */.eu("press"), key: keySchema }).strict(),
-    schemas/* object */.Ik({
-        type: schemas/* literal */.eu("fill"),
+const journeyActionSchema = schemas/* discriminatedUnion */.gMt("type", [
+    schemas/* object */.Ikc({ type: schemas/* literal */.euz("navigate"), url: schemas/* string */.YjP().url() }).strict(),
+    schemas/* object */.Ikc({ type: schemas/* literal */.euz("click"), target: targetSchema }).strict(),
+    schemas/* object */.Ikc({ type: schemas/* literal */.euz("press"), key: keySchema }).strict(),
+    schemas/* object */.Ikc({
+        type: schemas/* literal */.euz("fill"),
         target: targetSchema,
-        value: schemas/* string */.Yj().max(10_000)
+        value: schemas/* string */.YjP().max(10_000)
     })
         .strict(),
-    schemas/* object */.Ik({
-        type: schemas/* literal */.eu("waitFor"),
-        selector: schemas/* string */.Yj().min(1),
-        timeoutMs: schemas/* number */.ai().int().min(1).max(30_000).optional()
+    schemas/* object */.Ikc({
+        type: schemas/* literal */.euz("waitFor"),
+        selector: schemas/* string */.YjP().min(1),
+        timeoutMs: schemas/* number */.aig().int().min(1).max(30_000).optional()
     })
         .strict(),
-    schemas/* object */.Ik({ type: schemas/* literal */.eu("assertFocus"), target: targetSchema }).strict(),
-    schemas/* object */.Ik({
-        type: schemas/* literal */.eu("assertAccessibleName"),
+    schemas/* object */.Ikc({ type: schemas/* literal */.euz("assertFocus"), target: targetSchema }).strict(),
+    schemas/* object */.Ikc({
+        type: schemas/* literal */.euz("assertAccessibleName"),
         target: targetSchema,
-        name: schemas/* string */.Yj()
+        name: schemas/* string */.YjP()
     })
         .strict(),
-    schemas/* object */.Ik({
-        type: schemas/* literal */.eu("assertVisible"),
+    schemas/* object */.Ikc({
+        type: schemas/* literal */.euz("assertVisible"),
         target: targetSchema,
-        visible: schemas/* boolean */.zM().default(true)
+        visible: schemas/* boolean */.zMY().default(true)
     })
         .strict(),
-    schemas/* object */.Ik({
-        type: schemas/* literal */.eu("assertFocusWithin"),
-        selector: schemas/* string */.Yj().min(1)
+    schemas/* object */.Ikc({
+        type: schemas/* literal */.euz("assertFocusWithin"),
+        selector: schemas/* string */.YjP().min(1)
     })
         .strict(),
-    schemas/* object */.Ik({ type: schemas/* literal */.eu("assertFocusReturned"), target: targetSchema })
+    schemas/* object */.Ikc({ type: schemas/* literal */.euz("assertFocusReturned"), target: targetSchema })
         .strict()
 ]);
-const schema_keyboardJourneySchema = schemas/* object */.Ik({
-    schemaVersion: schemas/* literal */.eu("1.0.0"),
-    name: schemas/* string */.Yj().min(1).max(120),
-    stateLabel: schemas/* string */.Yj().min(1).default("default"),
-    actions: schemas/* array */.YO(journeyActionSchema).min(1).max(200)
+const schema_keyboardJourneySchema = schemas/* object */.Ikc({
+    schemaVersion: schemas/* literal */.euz("1.0.0"),
+    name: schemas/* string */.YjP().min(1).max(120),
+    stateLabel: schemas/* string */.YjP().min(1).default("default"),
+    actions: schemas/* array */.YOg(journeyActionSchema).min(1).max(200)
 })
     .strict();
-const journeyStepResultSchema = schemas/* object */.Ik({
-    index: schemas/* number */.ai().int().nonnegative(),
+const journeyStepResultSchema = schemas/* object */.Ikc({
+    index: schemas/* number */.aig().int().nonnegative(),
     action: journeyActionSchema,
-    status: schemas/* enum */.k5(["passed", "failed", "skipped"]),
-    focusedElement: schemas/* string */.Yj(),
-    accessibleName: schemas/* string */.Yj(),
-    failureReason: schemas/* string */.Yj().optional(),
-    durationMs: schemas/* number */.ai().nonnegative()
+    status: schemas/* enum */.k5n(["passed", "failed", "skipped"]),
+    focusedElement: schemas/* string */.YjP(),
+    accessibleName: schemas/* string */.YjP(),
+    failureReason: schemas/* string */.YjP().optional(),
+    durationMs: schemas/* number */.aig().nonnegative()
 })
     .strict();
-const schema_journeyReportSchema = schemas/* object */.Ik({
-    schemaVersion: schemas/* literal */.eu(constants_SCHEMA_VERSION),
-    reportType: schemas/* literal */.eu("keyboard-journey"),
-    runId: schemas/* string */.Yj().uuid(),
-    timestamp: schemas/* string */.Yj().datetime(),
-    journeyName: schemas/* string */.Yj(),
-    requestedUrl: schemas/* string */.Yj(),
-    finalUrl: schemas/* string */.Yj(),
-    route: schemas/* string */.Yj(),
-    stateLabel: schemas/* string */.Yj(),
-    pageTitle: schemas/* string */.Yj(),
+const schema_journeyReportSchema = schemas/* object */.Ikc({
+    schemaVersion: schemas/* literal */.euz(constants_SCHEMA_VERSION),
+    reportType: schemas/* literal */.euz("keyboard-journey"),
+    runId: schemas/* string */.YjP().uuid(),
+    timestamp: schemas/* string */.YjP().datetime(),
+    journeyName: schemas/* string */.YjP(),
+    requestedUrl: schemas/* string */.YjP(),
+    finalUrl: schemas/* string */.YjP(),
+    route: schemas/* string */.YjP(),
+    stateLabel: schemas/* string */.YjP(),
+    pageTitle: schemas/* string */.YjP(),
     viewport: viewportSchema,
-    browser: schemas/* object */.Ik({ name: schemas/* string */.Yj(), version: schemas/* string */.Yj() }).strict(),
-    engine: schemas/* object */.Ik({ name: schemas/* string */.Yj().min(1), version: schemas/* string */.Yj().min(1) })
+    browser: schemas/* object */.Ikc({ name: schemas/* string */.YjP(), version: schemas/* string */.YjP() }).strict(),
+    engine: schemas/* object */.Ikc({ name: schemas/* string */.YjP().min(1), version: schemas/* string */.YjP().min(1) })
         .strict(),
-    configuredWcagTags: schemas/* array */.YO(schemas/* string */.Yj()),
-    selectors: schemas/* object */.Ik({ include: schemas/* array */.YO(schemas/* string */.Yj()), exclude: schemas/* array */.YO(schemas/* string */.Yj()) })
+    configuredWcagTags: schemas/* array */.YOg(schemas/* string */.YjP()),
+    selectors: schemas/* object */.Ikc({ include: schemas/* array */.YOg(schemas/* string */.YjP()), exclude: schemas/* array */.YOg(schemas/* string */.YjP()) })
         .strict(),
-    authenticationMode: schemas/* enum */.k5([
+    authenticationMode: schemas/* enum */.k5n([
         "none",
         "headers",
         "storage-state",
         "headers-and-storage-state"
     ]),
-    findings: schemas/* array */.YO(findingSchema),
-    steps: schemas/* array */.YO(journeyStepResultSchema),
-    passed: schemas/* boolean */.zM(),
-    executionErrors: schemas/* array */.YO(executionErrorSchema),
-    partialResultReasons: schemas/* array */.YO(schemas/* string */.Yj()),
-    complete: schemas/* boolean */.zM(),
-    manualReview: schemas/* array */.YO(manualReviewSchema),
-    disclaimer: schemas/* literal */.eu(constants_NON_CONFORMANCE_DISCLAIMER)
+    findings: schemas/* array */.YOg(findingSchema),
+    steps: schemas/* array */.YOg(journeyStepResultSchema),
+    passed: schemas/* boolean */.zMY(),
+    executionErrors: schemas/* array */.YOg(executionErrorSchema),
+    partialResultReasons: schemas/* array */.YOg(schemas/* string */.YjP()),
+    complete: schemas/* boolean */.zMY(),
+    manualReview: schemas/* array */.YOg(manualReviewSchema),
+    disclaimer: schemas/* literal */.euz(constants_NON_CONFORMANCE_DISCLAIMER)
 })
     .strict();
 //# sourceMappingURL=schema.js.map
