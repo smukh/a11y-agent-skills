@@ -2,6 +2,7 @@
 
 <p>
   <a href="https://github.com/smukh/a11y-agent-skills/tree/main/skills"><img alt="Skills: 12" src="https://img.shields.io/badge/skills-12-1f6feb"></a>
+  <a href="https://skills.sh/smukh/a11y-agent-skills"><img alt="Total installs on skills.sh" src="https://skills.sh/b/smukh/a11y-agent-skills?label=installs"></a>
   <a href="https://agentskills.io/specification"><img alt="Format: Agent Skills" src="https://img.shields.io/badge/format-Agent%20Skills-6f42c1"></a>
   <a href="https://www.npmjs.com/package/@a11y-agent/core"><img alt="npm version" src="https://img.shields.io/npm/v/@a11y-agent/core?label=npm"></a>
   <a href="https://github.com/smukh/a11y-agent-skills/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/smukh/a11y-agent-skills"></a>
